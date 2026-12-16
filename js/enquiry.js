@@ -13,7 +13,7 @@
   'use strict';
 
   var CONFIG = {
-    accessKey: 'f8686cb0-37dc-4a33-a1e7-b6ee38da6416',
+    accessKey: 'f7216337-66de-4b27-93dc-4610304b50f8',
     endpoint: 'https://api.web3forms.com/submit',
     useCaptcha: true,              // set to false to turn the hCaptcha box off (it is skipped automatically on localhost)
     fromName: 'Sourceaz website',
