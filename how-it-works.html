@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How It Works | Sourceaz</title>
+<meta name="description" content="How Sourceaz works: choose ongoing procurement management with an agreed monthly fee, or end-to-end procurement with staged payments. Simple, flexible and managed from start to finish.">
+<link rel="canonical" href="https://sourceaz.biz/how-it-works.html">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cobalt:#1B3FBF;--cobalt-d:#142F94;--ink:#0B1230;--text:#273050;--tint:#EEF1F9;--line:#D9DEEC;--orange:#FF6B2C;--green:#1E9E6A;--soft:#A9B8EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font:400 1.06rem/1.75 "Source Serif 4",Georgia,serif;color:var(--text);background:#fff}
+h1,h2,h3,h4,.ui,button,label,nav a,.btn{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.12;letter-spacing:-.02em}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:96px 0}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.btn{display:inline-block;padding:15px 26px;border-radius:8px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--orange);color:var(--ink)}.btn-o:hover{background:#ff8450}
+.btn-l{border-color:rgba(255,255,255,.55);color:#fff}.btn-l:hover{background:rgba(255,255,255,.12)}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:28px}section{padding:72px 0}}
+
+/* header + hero */
+.top{background:var(--cobalt);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.logo{font:800 1.7rem "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;color:#fff;text-decoration:none}
+.bar .btn{padding:10px 20px;font-size:.95rem}
+.tog{display:none;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+nav{display:flex;justify-content:space-between;gap:14px;margin-top:18px;padding:14px 0;border-top:1px solid rgba(255,255,255,.22)}
+nav a{color:#dbe3ff;text-decoration:none;font-size:.84rem;font-weight:500;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+@media(max-width:1400px){.tog{display:block}.bar .btn{display:none}
+ nav{display:none;flex-direction:column;gap:0;margin-top:14px}nav.open{display:flex}
+ nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:1rem}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding:70px 0 100px}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5.6vw,4.4rem);font-weight:800;letter-spacing:-.035em;max-width:11em}
+.hero .sub{font:500 1.3rem/1.5 "Bricolage Grotesque",sans-serif;color:#fff;margin-top:26px;max-width:30em}
+.hero .msg{margin-top:16px;color:var(--soft);max-width:34em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:48px;padding:50px 0 72px}}
+
+/* purchasing desk (hero centrepiece) */
+.desk{background:#fff;border-radius:16px;padding:22px;box-shadow:0 30px 60px -30px rgba(5,10,50,.7);color:var(--ink)}
+.desk-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.desk-h b{font:700 1.05rem "Bricolage Grotesque",sans-serif}
+.desk-h span{font-size:.82rem;color:#6a7396}
+.row{padding:14px 0;border-top:1px solid var(--line)}
+.row-t{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.row-t b{font:700 .98rem "Bricolage Grotesque",sans-serif}
+.row small{display:block;color:#6a7396;font-size:.85rem;line-height:1.4}
+.pill{font:700 .78rem "Bricolage Grotesque",sans-serif;padding:5px 11px;border-radius:99px;white-space:nowrap;transition:background .4s,color .4s}
+.s0{background:#FFE3D4;color:#9a3300}.s1{background:#DCE4FF;color:var(--cobalt-d)}.s2{background:#DCE4FF;color:var(--cobalt-d)}.s3{background:#D5F2E5;color:#0f6b46}
+.bar2{height:4px;background:var(--tint);border-radius:4px;margin-top:10px;overflow:hidden}
+.bar2 i{display:block;height:100%;width:25%;background:var(--cobalt);border-radius:4px;transition:width .8s ease,background .4s}
+.bar2 i.d{background:var(--green)}
+
+/* what is */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pair div{padding:22px 24px}.pair div+div{background:var(--tint);border-left:1px solid var(--line)}
+.pair b{display:block;font:700 .9rem "Bricolage Grotesque",sans-serif;color:var(--ink);margin-bottom:6px}
+.big p+p{margin-top:16px}
+@media(max-width:600px){.pair{grid-template-columns:1fr}.pair div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* why outsource */
+.tint{background:var(--tint)}
+.lines>div{padding:26px 0;border-top:1px solid #c7cfe6;display:grid;grid-template-columns:240px 1fr;gap:24px}
+.lines>div:last-child{border-bottom:1px solid #c7cfe6}
+@media(max-width:700px){.lines>div{grid-template-columns:1fr;gap:6px}}
+
+/* services */
+.main-svc{background:var(--ink);color:#c4cbe6;border-radius:22px;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.main-svc h3{color:#fff;font-size:1.9rem;letter-spacing:-.02em}
+.main-svc .k{font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--orange);margin:6px 0 16px}
+.main-svc ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.main-svc li{padding-left:28px;position:relative;color:#fff}
+.main-svc li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border:solid var(--orange);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.fee{margin-top:22px;padding-top:18px;border-top:1px solid #2b3560;color:#fff}
+.main-svc .btn{margin-top:22px}
+@media(max-width:900px){.main-svc{grid-template-columns:1fr;padding:32px 26px;gap:28px}}
+.also h3.t{margin:64px 0 8px;font-size:1.05rem;color:#4a5378}
+.also a.r{display:grid;grid-template-columns:300px 1fr 110px;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;transition:background .2s,padding .2s}
+.also a.r:last-child{border-bottom:1px solid var(--line)}
+.also a.r:hover{background:var(--tint);padding-left:14px;padding-right:14px}
+.also a.r span{font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--cobalt);text-align:right}
+@media(max-width:800px){.also a.r{grid-template-columns:1fr;gap:4px}.also a.r span{text-align:left}}
+
+/* steps */
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:var(--line)}
+.steps li{position:relative}
+.steps .n{position:relative;display:flex;width:40px;height:40px;border-radius:50%;background:var(--cobalt);color:#fff;font:800 1rem "Bricolage Grotesque",sans-serif;align-items:center;justify-content:center;box-shadow:0 0 0 8px #fff}
+.steps h3{font-size:1.05rem;margin:16px 0 6px}
+.steps p{font-size:.95rem;line-height:1.6}
+.pay{margin-top:40px;font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+@media(max-width:900px){.steps{grid-template-columns:1fr;gap:28px}.steps::before{left:19px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .steps li{padding-left:64px}.steps .n{position:absolute;left:0;top:0}.steps h3{margin-top:6px}}
+
+/* industries */
+.ind{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px 12px}
+.ind li{font:500 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);padding:10px 20px;border:2px solid var(--cobalt);border-radius:99px}
+
+/* why choose */
+.why{background:var(--cobalt);color:var(--soft)}
+.why h2{color:#fff}
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.why-g div{padding:26px 0;border-top:1px solid rgba(255,255,255,.25)}
+.why-g h3{color:#fff;margin-bottom:6px}
+@media(max-width:800px){.why-g{grid-template-columns:1fr}}
+
+/* contact */
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label{font-weight:700;font-size:.9rem;color:var(--ink)}
+input,select,textarea{width:100%;padding:13px 14px;font:inherit;font-size:1rem;border:1.5px solid #c7cfe6;border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid #c3cff7;border-color:var(--cobalt)}
+form .btn{grid-column:1/-1;font-size:1.1rem;padding:18px}
+.note{grid-column:1/-1;font-size:.88rem;color:#58618a}
+.det{margin-top:26px;display:grid;gap:6px;font-family:"Bricolage Grotesque",sans-serif;font-weight:500}
+.det a{color:var(--cobalt)}
+@media(max-width:560px){form{grid-template-columns:1fr;padding:22px}}
+footer{background:var(--ink);color:#9aa4cc;padding:30px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* background photos */
+.top{position:relative;overflow:hidden}
+.top>.wrap{position:relative;z-index:1;max-width:1360px}
+.slides{position:absolute;inset:0;z-index:0;background:var(--cobalt-d)}
+.slides span{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:bgfade 18s infinite}
+.slides span:nth-child(1){background-image:url(img/bg1.jpeg)}
+.slides span:nth-child(2){background-image:url(img/bg2.jpeg);animation-delay:6s}
+.slides span:nth-child(3){background-image:url(img/bg3.jpeg);animation-delay:12s}
+.slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,47,148,.95) 0%,rgba(27,63,191,.82) 55%,rgba(27,63,191,.7) 100%)}
+@keyframes bgfade{0%{opacity:0}7%{opacity:1}33%{opacity:1}40%{opacity:0}100%{opacity:0}}
+.why{background:linear-gradient(rgba(27,63,191,.92),rgba(27,63,191,.92)),url(img/bg2.jpeg) center/cover var(--cobalt)}
+@media(prefers-reduced-motion:reduce){.slides span{animation:none}.slides span:first-child{opacity:1}}
+
+/* layout fixes */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:34px;align-items:start}
+.cols2 .pair{margin-top:0}
+@media(max-width:900px){.cols2{grid-template-columns:1fr;gap:28px}}
+.lines{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:40px;border-bottom:1px solid #c7cfe6}
+.lines>div{display:block;padding:26px 0}
+.lines>div:last-child{border-bottom:0}
+.lines h3{margin-bottom:6px}
+@media(max-width:700px){.lines{grid-template-columns:1fr}}
+.next{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.next ol{margin:12px 0 0;padding-left:22px;display:grid;gap:6px}
+
+/* motion */
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fromR{from{opacity:0;transform:translateX(60px) rotate(1.5deg)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.1)}}
+.slides span{animation:bgfade 18s infinite,zoom 24s ease-in-out infinite alternate}
+.hero>div:first-child>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>div:first-child>:nth-child(2){animation-delay:.15s}.hero>div:first-child>:nth-child(3){animation-delay:.3s}.hero>div:first-child>:nth-child(4){animation-delay:.45s}
+.desk{animation:fromR 1.1s cubic-bezier(.2,.7,.2,1) .4s both}
+.btn-o{position:relative;overflow:hidden}
+.btn-o::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out 2s infinite}
+@keyframes shine{0%,60%{left:-70%}100%{left:130%}}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.l{transform:translateX(-40px)}
+.js .rv.z{transform:scale(.85)}
+.js .rv.in{opacity:1;transform:none}
+.js .steps::before{transform:scaleX(0);transform-origin:left;transition:transform 1.4s ease .2s}
+.js .steps.in::before{transform:scaleX(1)}
+@media(max-width:900px){.js .steps::before{transform:scaleY(0);transform-origin:top}.js .steps.in::before{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){
+ .js .rv{opacity:1;transform:none;transition:none}
+ .js .steps::before{transform:none}
+ .hero>div:first-child>*,.desk,.btn-o::after{animation:none}
+ .slides span{animation:none}.slides span:first-child{opacity:1}}
+
+/* more energy in the white areas */
+.statement{font:800 clamp(1.7rem,3.6vw,2.9rem)/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;color:var(--cobalt);max-width:19em;margin:22px 0 48px}
+.pair{border:0;gap:14px;background:none;overflow:visible}
+.pair div{border-radius:14px;border:1px solid var(--line)}
+.pair div+div{background:var(--cobalt);color:#fff;border:0;border-left:0;transform:translateY(-10px);box-shadow:0 26px 40px -24px rgba(27,63,191,.85)}
+.pair div+div b{color:var(--orange)}
+.photo-band{padding:120px 0;background:linear-gradient(100deg,rgba(11,18,48,.9) 15%,rgba(20,47,148,.7)),url(img/bg3.jpeg) center/cover}
+.band-q{font:800 clamp(2.1rem,5vw,4rem)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;color:#fff;max-width:13em}
+.band-q span{color:var(--soft)}
+.kw{display:block;font:800 clamp(3.4rem,8vw,6rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em;color:transparent;-webkit-text-stroke:2px var(--cobalt);transition:color .35s;margin-bottom:14px}
+.lines>div:hover .kw{color:var(--cobalt)}
+.lines>div{padding:34px 0 30px}
+
+/* photos */
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.js .pic.rv img{transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .pic.rv.in img{transform:none}
+.svc-wrap{border-radius:22px;overflow:hidden;background:var(--ink)}
+.svc-wrap>img{height:300px;object-position:center 35%}
+.svc-wrap .main-svc{border-radius:0;margin:0}
+.banner{position:relative;margin:56px 0 0;border-radius:22px;overflow:hidden;min-height:360px;background:var(--ink)}
+.banner img{position:absolute;inset:0}
+.banner figcaption{position:relative;min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:44px 52px;max-width:540px;color:#fff}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,48,.9) 0%,rgba(11,18,48,.7) 38%,rgba(11,18,48,0) 68%)}
+.banner figcaption{z-index:2}
+.banner b{font:800 clamp(1.6rem,3vw,2.3rem)/1.1 "Bricolage Grotesque",sans-serif;letter-spacing:-.025em}
+.banner span{color:#d7defa}
+@media(max-width:760px){.banner::after{background:rgba(11,18,48,.78)}.banner figcaption{padding:32px 26px}}
+.cbanner{margin:0 0 64px;border-radius:22px;overflow:hidden;height:320px}
+@media(max-width:700px){.cbanner{height:220px;margin-bottom:44px}}
+.to-top{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--orange);color:var(--ink);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(11,18,48,.6);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:60}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#ff8450}
+.to-top:hover svg{animation:nudge .7s ease infinite alternate}
+@keyframes nudge{to{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.js .pic.rv img{transform:none}.to-top:hover svg{animation:none}}
+
+/* how it works */
+.hw{background:var(--tint);padding:56px 0 84px}
+.crumb2{font:500 .92rem "Bricolage Grotesque",sans-serif;color:#58618a}
+.crumb2 a{color:var(--cobalt);text-decoration:none}.crumb2 a:hover{text-decoration:underline}.crumb2 span{margin:0 9px}
+.hw h1{font-size:clamp(2.3rem,5vw,4rem);font-weight:800;letter-spacing:-.035em;margin:18px 0 20px;max-width:13em}
+.lead2{font-size:1.15rem;max-width:36em}
+.hw>.wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hw>.wrap>:nth-child(2){animation-delay:.08s}.hw>.wrap>:nth-child(3){animation-delay:.16s}.hw>.wrap>:nth-child(4){animation-delay:.28s}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.pk{display:flex;flex-direction:column;gap:8px;background:#fff;border:1.5px solid #c7cfe6;border-radius:22px;padding:30px;text-decoration:none;position:relative;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.pk::before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:var(--cobalt)}
+.pk.o2::before{background:var(--orange)}
+.pk:hover{transform:translateY(-5px);border-color:var(--cobalt);box-shadow:0 26px 40px -30px rgba(11,18,48,.6)}
+.optag{align-self:flex-start;font:700 .82rem "Bricolage Grotesque",sans-serif;color:var(--cobalt);border:1.5px solid var(--cobalt);border-radius:99px;padding:4px 13px}
+.pk.o2 .optag{color:#b4440f;border-color:#b4440f}
+.pk h3{font-size:1.45rem;letter-spacing:-.02em}
+.pk .fee{font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--ink);margin-top:6px}
+.pk .go{font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--cobalt)}
+@media(max-width:800px){.pick{grid-template-columns:1fr}}
+.fig{border-radius:22px;overflow:hidden;background:var(--tint);margin:0}
+.fig img{display:block;width:100%;height:100%;object-fit:cover}
+.op{padding:92px 0}
+.opg{display:grid;grid-template-columns:360px 1fr;gap:56px;align-items:start}
+.opg.rev{grid-template-columns:1fr 360px}.opg.rev .opi{order:2}
+.opi{position:sticky;top:28px}
+.opi h2{font-size:clamp(1.8rem,3vw,2.3rem);margin:14px 0 10px}
+.opi .fig{height:200px;margin:22px 0}
+.payl{background:var(--tint);border-left:4px solid var(--orange);border-radius:0 14px 14px 0;padding:14px 18px;font:600 1rem/1.4 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.tint .payl{background:#fff}
+.opi .btn{margin-top:20px}
+.opi a.more{display:inline-block;margin-top:18px;margin-left:14px;font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--cobalt)}
+.tline{list-style:none;margin:0;padding:0;display:grid;gap:16px;position:relative}
+.tline::before{content:"";position:absolute;left:34px;top:30px;bottom:30px;width:2px;background:#c7cfe6}
+.tline li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:20px;background:#fff;border:1px solid #c7cfe6;border-radius:18px;padding:24px 28px 24px 22px;transition:border-color .25s,transform .25s}
+.tline li:hover{border-color:var(--cobalt);transform:translateX(4px)}
+.tline .n{width:44px;height:44px;border-radius:50%;background:var(--cobalt);color:#fff;font:800 1.1rem "Bricolage Grotesque",sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px #fff;position:relative;z-index:1}
+.o2 .tline .n{background:#c24a12}
+.tint .tline li{background:#fff}
+.tline small{display:block;font:700 .8rem "Bricolage Grotesque",sans-serif;color:#6a7396;margin-bottom:2px}
+.tline h3{font-size:1.2rem;margin-bottom:6px}
+@media(max-width:960px){.opg,.opg.rev{grid-template-columns:1fr;gap:34px}.opg.rev .opi{order:0}.opi{position:static}.op{padding:64px 0}}
+@media(max-width:520px){.tline li{grid-template-columns:44px 1fr;gap:14px;padding:20px 18px}.tline::before{left:40px}}
+.pay-s{background:var(--ink);color:#c4cbe6;padding:96px 0}
+.pay-s h2{color:#fff}
+.pay-s .intro2{margin-top:16px;max-width:42em;font-size:1.1rem}
+.paycards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.paycards>div{border-radius:20px;padding:32px}
+.paycards .a{background:var(--cobalt);color:#dbe3ff}.paycards .b{background:#fff;color:var(--text)}
+.paycards h3{font-size:1.3rem;margin-bottom:8px}.paycards .a h3{color:#fff}
+.paycards p.big{font:800 1.35rem/1.25 "Bricolage Grotesque",sans-serif;margin-top:14px;color:var(--ink)}
+.paycards .a p.big{color:#fff}
+@media(max-width:800px){.paycards{grid-template-columns:1fr}}
+.agreed{margin-top:26px;border:1.5px solid rgba(255,255,255,.28);border-radius:18px;padding:28px 30px}
+.agreed p{color:#fff;font:600 1.1rem/1.45 "Bricolage Grotesque",sans-serif;max-width:40em}
+.chips{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:99px;padding:8px 16px;font:600 .95rem "Bricolage Grotesque",sans-serif}
+.ctl{background:#fff}
+.arr-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:44px}
+.pts{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.pts li{display:grid;grid-template-columns:44px 1fr;gap:16px}
+.pts i{width:44px;height:44px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center}
+.pts i svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pts h3{margin-bottom:2px}
+.flow{background:var(--tint);border-radius:22px;padding:22px;color:var(--ink)}
+.flow svg{display:block;width:100%;height:auto}
+.flow small{display:block;margin-top:8px;color:#6a7396;font-size:.85rem;text-align:center}
+.flow .mv{stroke-dasharray:6 6;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-24}}
+@media(max-width:900px){.arr-g{grid-template-columns:1fr}}
+.faq{max-width:820px;margin-top:36px}
+.faq details{border-bottom:1px solid #c7cfe6;padding:22px 0}
+.faq details:first-child{border-top:1px solid #c7cfe6}
+.faq summary{cursor:pointer;list-style:none;position:relative;padding-right:40px;font:700 1.12rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:-4px;font-size:1.7rem;color:var(--cobalt);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin-top:12px;max-width:44em}
+@media(prefers-reduced-motion:reduce){.hw>.wrap>*{animation:none}.flow .mv{animation:none}}
+
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{display:block;width:46px;height:46px}
+.logo span i{font-style:normal;color:var(--orange)}
+.logo .lt{display:flex;flex-direction:column;gap:3px}
+.logo .lt b{font:800 1.65rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}
+.logo .lt small{font:600 .6rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfd8ff}
+@media(max-width:400px){.logo .lt small{letter-spacing:.14em;font-size:.55rem}}
+</style>
+</head>
+<body>
+
+<div class="top" id="top">
+ <div class="wrap">
+  <div class="bar">
+   <a class="logo" href="index.html" aria-label="Sourceaz home"><img src="img/logo-mark.png" alt="" width="46" height="46"><span class="lt"><b>Sourceaz<i>.</i></b><small>Source Your Dream</small></span></a>
+   <a class="btn btn-o" href="#contact">Request a Consultation</a>
+   <button class="tog" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html">Home</a>
+   <a href="outsourced-procurement-management.html">Outsourced Procurement Management</a>
+   <a href="inventory-purchasing-management.html">Inventory &amp; Purchasing Management</a>
+   <a href="supplier-management-cost-reduction.html">Supplier Management &amp; Cost Reduction</a>
+   <a href="global-supplier-sourcing.html">Global Supplier Sourcing</a>
+   <a href="how-it-works.html" aria-current="page">How It Works</a>
+   <a href="about.html">About Sourceaz</a>
+   <a href="contact.html">Contact Us</a>
+  </nav>
+ </div>
+</div>
+
+<section class="hw">
+ <div class="wrap">
+  <p class="crumb2"><a href="index.html">Home</a><span>/</span>How It Works</p>
+  <h1>Simple, flexible and managed from start to finish</h1>
+  <p class="lead2">Choose the service that best suits your business.</p>
+  <div class="pick">
+   <a class="pk" href="#option1"><span class="optag">Option 1</span><h3>Ongoing Procurement Management</h3><p>Your external purchasing department, managing your purchasing day to day.</p><span class="fee">Payment: an agreed monthly service fee</span><span class="go">See the 5 steps &darr;</span></a>
+   <a class="pk o2" href="#option2"><span class="optag">Option 2</span><h3>End-to-End Procurement</h3><p>From supplier selection to your warehouse, we coordinate the entire process.</p><span class="fee">Payment: agreed staged payments based on project milestones</span><span class="go">See the 6 steps &darr;</span></a>
+  </div>
+ </div>
+</section>
+
+<main>
+
+<section class="op" id="option1">
+ <div class="wrap opg">
+  <aside class="opi">
+   <span class="optag">Option 1</span>
+   <h2>Ongoing Procurement Management</h2>
+   <p>We manage your ongoing purchasing activities, helping your business keep better control of inventory, suppliers and purchasing requirements.</p>
+   <figure class="fig"><img src="img/bg18.jpeg" alt="Four colleagues around a table discussing documents in a glass-walled meeting room" width="1344" height="756" loading="lazy" decoding="async"></figure>
+   <p class="payl">Payment: An agreed monthly service fee.</p>
+   <a class="btn btn-o" href="#contact">Request a Consultation</a><a class="more" href="outsourced-procurement-management.html">About this service &rarr;</a>
+  </aside>
+  <ol class="tline"><li><span class="n">1</span><div><small>Step 1</small><h3>Understand Your Business</h3><p>We discuss your products, suppliers, purchasing requirements and business objectives.</p></div></li><li><span class="n">2</span><div><small>Step 2</small><h3>Review &amp; Analyse</h3><p>We review your current inventory, suppliers and purchasing processes.</p></div></li><li><span class="n">3</span><div><small>Step 3</small><h3>Develop a Purchasing Plan</h3><p>We establish purchasing schedules, replenishment requirements and supplier management processes.</p></div></li><li><span class="n">4</span><div><small>Step 4</small><h3>Manage Your Purchasing</h3><p>We coordinate suppliers, purchase orders, order progress and delivery schedules.</p></div></li><li><span class="n">5</span><div><small>Step 5</small><h3>Monitor &amp; Improve</h3><p>We provide regular purchasing reports, updates and recommendations.</p></div></li></ol>
+ </div>
+</section>
+
+<section class="op tint o2" id="option2">
+ <div class="wrap opg rev">
+  <aside class="opi">
+   <span class="optag" style="color:#b4440f;border-color:#b4440f">Option 2</span>
+   <h2>End-to-End Procurement</h2>
+   <p>We manage complete procurement projects, including product sourcing, sampling, supplier negotiations, ordering, production and logistics.</p>
+   <figure class="fig"><img src="img/bg13.jpeg" alt="Two colleagues reviewing an order on a clipboard beside shipping containers at a port" width="1344" height="756" loading="lazy" decoding="async"></figure>
+   <p class="payl">Payment: Agreed staged payments based on project milestones.</p>
+   <a class="btn btn-o" href="#contact">Request a Consultation</a><a class="more" href="global-supplier-sourcing.html">About this service &rarr;</a>
+  </aside>
+  <ol class="tline"><li><span class="n">1</span><div><small>Step 1</small><h3>Understand Your Requirements</h3><p>You provide the product specifications, quantities, quality expectations and target budget.</p></div></li><li><span class="n">2</span><div><small>Step 2</small><h3>Supplier Research &amp; Selection</h3><p>We identify suitable suppliers, compare quotations and negotiate pricing.</p></div></li><li><span class="n">3</span><div><small>Step 3</small><h3>Sampling &amp; Approval</h3><p>We arrange samples and coordinate product testing or approval before proceeding.</p></div></li><li><span class="n">4</span><div><small>Step 4</small><h3>Ordering &amp; Production</h3><p>We coordinate purchase orders, production schedules and supplier communication.</p></div></li><li><span class="n">5</span><div><small>Step 5</small><h3>Quality &amp; Logistics</h3><p>We arrange agreed inspections, freight, shipping, customs and import coordination.</p></div></li><li><span class="n">6</span><div><small>Step 6</small><h3>Warehouse Delivery</h3><p>We coordinate transportation and final delivery to your warehouse, with a procurement cost summary.</p></div></li></ol>
+ </div>
+</section>
+
+<section class="pay-s" id="payments">
+ <div class="wrap">
+  <h2>How payments and responsibilities work</h2>
+  <p class="intro2">Sourceaz offers flexible payment arrangements depending on the service.</p>
+  <div class="paycards">
+   <div class="a"><span class="optag" style="color:#fff;border-color:rgba(255,255,255,.6)">Option 1</span><h3 style="margin-top:12px">Ongoing procurement management</h3><p>For ongoing procurement management, clients pay an agreed monthly service fee.</p><p class="big">Agreed monthly service fee</p></div>
+   <div class="b"><span class="optag" style="color:#b4440f;border-color:#b4440f">Option 2</span><h3 style="margin-top:12px">End-to-end procurement projects</h3><p>For end-to-end procurement projects, payments are arranged in stages to cover agreed project costs and service fees.</p><p class="big">Staged payments</p></div>
+  </div>
+  <div class="agreed">
+   <p>The payment arrangement, supplier payment authority, ownership of goods, import responsibilities and delivery terms will be agreed before each project begins.</p>
+   <ul class="chips"><li>Payment arrangement</li><li>Supplier payment authority</li><li>Ownership of goods</li><li>Import responsibilities</li><li>Delivery terms</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="ctl" id="arrangement">
+ <div class="wrap">
+  <span class="optag">Option 1</span>
+  <h2 style="max-width:16em;margin-top:14px">With ongoing procurement management, you stay in control</h2>
+  <p style="margin-top:16px;max-width:40em">Sourceaz manages the procurement process. The stock, the budget and the payments remain yours.</p>
+  <div class="arr-g">
+   <ul class="pts"><li><i><svg viewBox="0 0 24 24"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg></i><div><h3>You own all stock</h3><p>The goods you buy belong to your business.</p></div></li><li><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></i><div><h3>You approve budgets and orders</h3><p>Nothing is ordered without your approval.</p></div></li><li><i><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 11h20"/></svg></i><div><h3>You pay suppliers directly</h3><p>Your money goes straight to your suppliers.</p></div></li></ul>
+   <div class="flow"><svg viewBox="0 0 460 300" role="img" aria-label="Diagram: the client pays suppliers directly and pays Sourceaz an agreed service fee. Sourceaz manages orders and communication with suppliers.">
+<defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FF6B2C"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1B3FBF"/></marker></defs>
+<path d="M205 72L112 220" stroke="#FF6B2C" stroke-width="3" fill="none" marker-end="url(#ao)"/>
+<path d="M255 72L348 220" stroke="#FF6B2C" stroke-width="3" fill="none" marker-end="url(#ao)"/>
+<path class="mv" d="M158 262H300" stroke="#1B3FBF" stroke-width="3" fill="none" marker-end="url(#ac)"/>
+<rect x="165" y="14" width="130" height="58" rx="14" fill="#0B1230"/><text x="230" y="49" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="17">You (client)</text>
+<rect x="18" y="226" width="140" height="58" rx="14" fill="#1B3FBF"/><text x="88" y="261" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="17">Sourceaz</text>
+<rect x="302" y="226" width="140" height="58" rx="14" fill="#E9EDFB" stroke="#1B3FBF" stroke-width="2"/><text x="372" y="261" text-anchor="middle" fill="#0B1230" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="17">Suppliers</text>
+<text x="146" y="136" text-anchor="end" fill="#c24a12" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="13">Agreed</text><text x="146" y="153" text-anchor="end" fill="#c24a12" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="13">service fee</text>
+<text x="316" y="136" fill="#c24a12" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="13">Pays suppliers</text><text x="316" y="153" fill="#c24a12" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="13">directly</text>
+<text x="230" y="236" text-anchor="middle" fill="#1B3FBF" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="12">Manages orders</text><text x="230" y="251" text-anchor="middle" fill="#1B3FBF" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="12">&amp; follow-ups</text>
+</svg><small>Who pays whom, and who does what</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="tint" id="faq">
+ <div class="wrap">
+  <h2>Common questions</h2>
+  <div class="faq">
+   <details><summary>Which option should I choose?</summary><p>Choose ongoing procurement management if you want your day-to-day purchasing managed for an agreed monthly fee. Choose end-to-end procurement if you want a specific sourcing project managed from supplier selection through to delivery at your warehouse. If you are not sure, tell us what you need and we will recommend one.</p></details>
+   <details><summary>Who owns the stock and who pays the suppliers?</summary><p>With ongoing procurement management, you own all stock, approve purchasing budgets and orders, and pay your suppliers directly. For end-to-end procurement projects, supplier payment authority, ownership of goods, import responsibilities and delivery terms are agreed before each project begins.</p></details>
+   <details><summary>How does Sourceaz get paid?</summary><p>Ongoing procurement management is charged as an agreed monthly service fee. End-to-end procurement projects are paid in agreed stages based on project milestones.</p></details>
+   <details><summary>Do I approve orders?</summary><p>With ongoing procurement management, yes. You approve purchasing budgets and orders. For end-to-end projects, we coordinate product testing or approval at the sampling stage before proceeding.</p></details>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="split">
+  <div>
+   <h2>Which option suits your business?</h2>
+   <p style="margin-top:18px">Tell us about your business and what you need. We will recommend the right option and explain the fee before we start.</p>
+   <div class="det"><a href="mailto:info@sourceaz.biz">info@sourceaz.biz</a><a href="tel:1300089357">1300 089 357</a><a href="https://www.sourceaz.biz">www.sourceaz.biz</a></div>
+   <div class="next"><h3>What happens next</h3><ol><li>We reply to your enquiry.</li><li>We talk through your needs in a consultation.</li><li>We recommend an option and an agreed fee.</li></ol></div>
+  </div>
+  <form action="https://api.web3forms.com/submit" method="POST" data-enquiry data-label="How It Works">
+   <div class="f"><label for="n">Name *</label><input id="n" name="name" required autocomplete="name"></div>
+   <div class="f"><label for="c">Company name</label><input id="c" name="company" autocomplete="organization"></div>
+   <div class="f"><label for="e">Email *</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+   <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="f"><label for="t">Type of business</label><select id="t" name="business_type"><option value="">Select your industry</option><option>Manufacturing &amp; Engineering</option><option>Plumbing, Tapware &amp; Building Products</option><option>Wholesale &amp; Distribution</option><option>Import &amp; Export</option><option>Hardware &amp; Industrial Supplies</option><option>Packaging &amp; General Merchandise</option><option>Retail &amp; Product-Based</option><option>Other</option></select></div>
+   <div class="f"><label for="s">What procurement support do you need?</label><select id="s" name="support_needed"><option value="">Select a service</option><option>Ongoing procurement management</option><option>Inventory &amp; purchasing planning</option><option>Supplier management &amp; cost reduction</option><option>Product sourcing support</option><option>Not sure yet</option></select></div>
+   <div class="f full"><label for="m">Message</label><textarea id="m" name="message" rows="4" placeholder="What does your business buy, and how often?"></textarea></div>
+   <button class="btn btn-o" type="submit">Request a Procurement Consultation</button>
+   <p class="note">* Required. We reply to every enquiry and use your details only to respond.</p>
+  </form>
+  </div>
+ </div>
+</section>
+
+</main>
+<footer><div class="wrap"><span>© Sourceaz. All rights reserved.</span><span>1300 089 357 · info@sourceaz.biz</span></div></footer>
+
+<a class="to-top" href="#top" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></a>
+
+<script>
+(function(){
+  var tt=document.querySelector(".to-top");
+  function chk(){tt.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  var t=document.querySelector('.tog'),n=document.getElementById('nav');
+  t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+  var map=[['.pk','',null],['.opi','',0],['.tline li','',null],['.pay-s h2','',0],['.intro2','',1],['.paycards>div','',null],['.agreed','',0],['#arrangement .wrap>*:not(.arr-g)','',null],['.pts li','l',null],['.flow','z',1],['#faq h2','',0],['.faq details','',null],['#contact h2','',0],['#contact .split>div:first-child>p','',1],['.det','',2],['.next','',3],['form','',1]];
+  if('IntersectionObserver' in window){
+   var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+   map.forEach(function(m){document.querySelectorAll(m[0]).forEach(function(el,i){if(el.classList.contains('rv'))return;el.classList.add('rv');if(m[1])el.classList.add(m[1]);el.style.setProperty('--d',((m[2]===null?i%3:m[2])*0.1)+'s');io.observe(el)})});
+  }else{document.documentElement.classList.remove('js')}
+})();
+</script>
+<script src="js/enquiry.js" defer></script>
+</body>
+</html>

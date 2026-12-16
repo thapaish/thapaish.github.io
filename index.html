@@ -1,495 +1,447 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <title>Sourceaz</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="We offer a one-stop shop for all-commercial product sourcing" name="description">
-	
-    <link rel="canonical" href="https://sourceaz.biz/index.html" />
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sourceaz | Your Outsourced Procurement Department</title>
+<meta name="description" content="Outsourced procurement management for small and medium-sized businesses. We manage your purchasing, inventory planning and supplier relationships for an agreed monthly fee.">
+<link rel="canonical" href="https://sourceaz.biz/index.html">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cobalt:#1B3FBF;--cobalt-d:#142F94;--ink:#0B1230;--text:#273050;--tint:#EEF1F9;--line:#D9DEEC;--orange:#FF6B2C;--green:#1E9E6A;--soft:#A9B8EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font:400 1.06rem/1.75 "Source Serif 4",Georgia,serif;color:var(--text);background:#fff}
+h1,h2,h3,h4,.ui,button,label,nav a,.btn{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.12;letter-spacing:-.02em}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:96px 0}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.btn{display:inline-block;padding:15px 26px;border-radius:8px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--orange);color:var(--ink)}.btn-o:hover{background:#ff8450}
+.btn-l{border-color:rgba(255,255,255,.55);color:#fff}.btn-l:hover{background:rgba(255,255,255,.12)}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:28px}section{padding:72px 0}}
 
-    <!-- Favicon -->
-    <link href="img/favicon.png" rel="icon">
+/* header + hero */
+.top{background:var(--cobalt);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.logo{font:800 1.7rem "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;color:#fff;text-decoration:none}
+.bar .btn{padding:10px 20px;font-size:.95rem}
+.tog{display:none;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+nav{display:flex;justify-content:space-between;gap:14px;margin-top:18px;padding:14px 0;border-top:1px solid rgba(255,255,255,.22)}
+nav a{color:#dbe3ff;text-decoration:none;font-size:.84rem;font-weight:500;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+@media(max-width:1400px){.tog{display:block}.bar .btn{display:none}
+ nav{display:none;flex-direction:column;gap:0;margin-top:14px}nav.open{display:flex}
+ nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:1rem}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding:70px 0 100px}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5.6vw,4.4rem);font-weight:800;letter-spacing:-.035em;max-width:11em}
+.hero .sub{font:500 1.3rem/1.5 "Bricolage Grotesque",sans-serif;color:#fff;margin-top:26px;max-width:30em}
+.hero .msg{margin-top:16px;color:var(--soft);max-width:34em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:48px;padding:50px 0 72px}}
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet">
-	
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap" rel="stylesheet">
+/* purchasing desk (hero centrepiece) */
+.desk{background:#fff;border-radius:16px;padding:22px;box-shadow:0 30px 60px -30px rgba(5,10,50,.7);color:var(--ink)}
+.desk-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.desk-h b{font:700 1.05rem "Bricolage Grotesque",sans-serif}
+.desk-h span{font-size:.82rem;color:#6a7396}
+.row{padding:14px 0;border-top:1px solid var(--line)}
+.row-t{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.row-t b{font:700 .98rem "Bricolage Grotesque",sans-serif}
+.row small{display:block;color:#6a7396;font-size:.85rem;line-height:1.4}
+.pill{font:700 .78rem "Bricolage Grotesque",sans-serif;padding:5px 11px;border-radius:99px;white-space:nowrap;transition:background .4s,color .4s}
+.s0{background:#FFE3D4;color:#9a3300}.s1{background:#DCE4FF;color:var(--cobalt-d)}.s2{background:#DCE4FF;color:var(--cobalt-d)}.s3{background:#D5F2E5;color:#0f6b46}
+.bar2{height:4px;background:var(--tint);border-radius:4px;margin-top:10px;overflow:hidden}
+.bar2 i{display:block;height:100%;width:25%;background:var(--cobalt);border-radius:4px;transition:width .8s ease,background .4s}
+.bar2 i.d{background:var(--green)}
 
-    <!-- Icon Font Stylesheet -->
-	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-	
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+/* what is */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pair div{padding:22px 24px}.pair div+div{background:var(--tint);border-left:1px solid var(--line)}
+.pair b{display:block;font:700 .9rem "Bricolage Grotesque",sans-serif;color:var(--ink);margin-bottom:6px}
+.big p+p{margin-top:16px}
+@media(max-width:600px){.pair{grid-template-columns:1fr}.pair div+div{border-left:0;border-top:1px solid var(--line)}}
 
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+/* why outsource */
+.tint{background:var(--tint)}
+.lines>div{padding:26px 0;border-top:1px solid #c7cfe6;display:grid;grid-template-columns:240px 1fr;gap:24px}
+.lines>div:last-child{border-bottom:1px solid #c7cfe6}
+@media(max-width:700px){.lines>div{grid-template-columns:1fr;gap:6px}}
 
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
+/* services */
+.main-svc{background:var(--ink);color:#c4cbe6;border-radius:22px;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.main-svc h3{color:#fff;font-size:1.9rem;letter-spacing:-.02em}
+.main-svc .k{font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--orange);margin:6px 0 16px}
+.main-svc ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.main-svc li{padding-left:28px;position:relative;color:#fff}
+.main-svc li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border:solid var(--orange);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.fee{margin-top:22px;padding-top:18px;border-top:1px solid #2b3560;color:#fff}
+.main-svc .btn{margin-top:22px}
+@media(max-width:900px){.main-svc{grid-template-columns:1fr;padding:32px 26px;gap:28px}}
+.also h3.t{margin:64px 0 8px;font-size:1.05rem;color:#4a5378}
+.also a.r{display:grid;grid-template-columns:300px 1fr 110px;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;transition:background .2s,padding .2s}
+.also a.r:last-child{border-bottom:1px solid var(--line)}
+.also a.r:hover{background:var(--tint);padding-left:14px;padding-right:14px}
+.also a.r span{font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--cobalt);text-align:right}
+@media(max-width:800px){.also a.r{grid-template-columns:1fr;gap:4px}.also a.r span{text-align:left}}
 
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
-	
-	<link href="css/custom.css" rel="stylesheet">
-	
+/* steps */
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:var(--line)}
+.steps li{position:relative}
+.steps .n{position:relative;display:flex;width:40px;height:40px;border-radius:50%;background:var(--cobalt);color:#fff;font:800 1rem "Bricolage Grotesque",sans-serif;align-items:center;justify-content:center;box-shadow:0 0 0 8px #fff}
+.steps h3{font-size:1.05rem;margin:16px 0 6px}
+.steps p{font-size:.95rem;line-height:1.6}
+.pay{margin-top:40px;font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+@media(max-width:900px){.steps{grid-template-columns:1fr;gap:28px}.steps::before{left:19px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .steps li{padding-left:64px}.steps .n{position:absolute;left:0;top:0}.steps h3{margin-top:6px}}
+
+/* industries */
+.ind{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px 12px}
+.ind li{font:500 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);padding:10px 20px;border:2px solid var(--cobalt);border-radius:99px}
+
+/* why choose */
+.why{background:var(--cobalt);color:var(--soft)}
+.why h2{color:#fff}
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.why-g div{padding:26px 0;border-top:1px solid rgba(255,255,255,.25)}
+.why-g h3{color:#fff;margin-bottom:6px}
+@media(max-width:800px){.why-g{grid-template-columns:1fr}}
+
+/* contact */
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label{font-weight:700;font-size:.9rem;color:var(--ink)}
+input,select,textarea{width:100%;padding:13px 14px;font:inherit;font-size:1rem;border:1.5px solid #c7cfe6;border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid #c3cff7;border-color:var(--cobalt)}
+form .btn{grid-column:1/-1;font-size:1.1rem;padding:18px}
+.note{grid-column:1/-1;font-size:.88rem;color:#58618a}
+.det{margin-top:26px;display:grid;gap:6px;font-family:"Bricolage Grotesque",sans-serif;font-weight:500}
+.det a{color:var(--cobalt)}
+@media(max-width:560px){form{grid-template-columns:1fr;padding:22px}}
+footer{background:var(--ink);color:#9aa4cc;padding:30px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* background photos */
+.top{position:relative;overflow:hidden}
+.top>.wrap{position:relative;z-index:1;max-width:1360px}
+.slides{position:absolute;inset:0;z-index:0;background:var(--cobalt-d)}
+.slides span{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:bgfade 18s infinite}
+.slides span:nth-child(1){background-image:url(img/bg1.jpeg)}
+.slides span:nth-child(2){background-image:url(img/bg2.jpeg);animation-delay:6s}
+.slides span:nth-child(3){background-image:url(img/bg3.jpeg);animation-delay:12s}
+.slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,47,148,.95) 0%,rgba(27,63,191,.82) 55%,rgba(27,63,191,.7) 100%)}
+@keyframes bgfade{0%{opacity:0}7%{opacity:1}33%{opacity:1}40%{opacity:0}100%{opacity:0}}
+.why{background:linear-gradient(rgba(27,63,191,.92),rgba(27,63,191,.92)),url(img/bg2.jpeg) center/cover var(--cobalt)}
+@media(prefers-reduced-motion:reduce){.slides span{animation:none}.slides span:first-child{opacity:1}}
+
+/* layout fixes */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:34px;align-items:start}
+.cols2 .pair{margin-top:0}
+@media(max-width:900px){.cols2{grid-template-columns:1fr;gap:28px}}
+.lines{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:40px;border-bottom:1px solid #c7cfe6}
+.lines>div{display:block;padding:26px 0}
+.lines>div:last-child{border-bottom:0}
+.lines h3{margin-bottom:6px}
+@media(max-width:700px){.lines{grid-template-columns:1fr}}
+.next{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.next ol{margin:12px 0 0;padding-left:22px;display:grid;gap:6px}
+
+/* motion */
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fromR{from{opacity:0;transform:translateX(60px) rotate(1.5deg)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.1)}}
+.slides span{animation:bgfade 18s infinite,zoom 24s ease-in-out infinite alternate}
+.hero>div:first-child>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>div:first-child>:nth-child(2){animation-delay:.15s}.hero>div:first-child>:nth-child(3){animation-delay:.3s}.hero>div:first-child>:nth-child(4){animation-delay:.45s}
+.desk{animation:fromR 1.1s cubic-bezier(.2,.7,.2,1) .4s both}
+.btn-o{position:relative;overflow:hidden}
+.btn-o::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out 2s infinite}
+@keyframes shine{0%,60%{left:-70%}100%{left:130%}}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.l{transform:translateX(-40px)}
+.js .rv.z{transform:scale(.85)}
+.js .rv.in{opacity:1;transform:none}
+.js .steps::before{transform:scaleX(0);transform-origin:left;transition:transform 1.4s ease .2s}
+.js .steps.in::before{transform:scaleX(1)}
+@media(max-width:900px){.js .steps::before{transform:scaleY(0);transform-origin:top}.js .steps.in::before{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){
+ .js .rv{opacity:1;transform:none;transition:none}
+ .js .steps::before{transform:none}
+ .hero>div:first-child>*,.desk,.btn-o::after{animation:none}
+ .slides span{animation:none}.slides span:first-child{opacity:1}}
+
+/* more energy in the white areas */
+.statement{font:800 clamp(1.7rem,3.6vw,2.9rem)/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;color:var(--cobalt);max-width:19em;margin:22px 0 48px}
+.pair{border:0;gap:14px;background:none;overflow:visible}
+.pair div{border-radius:14px;border:1px solid var(--line)}
+.pair div+div{background:var(--cobalt);color:#fff;border:0;border-left:0;transform:translateY(-10px);box-shadow:0 26px 40px -24px rgba(27,63,191,.85)}
+.pair div+div b{color:var(--orange)}
+.photo-band{padding:120px 0;background:linear-gradient(100deg,rgba(11,18,48,.9) 15%,rgba(20,47,148,.7)),url(img/bg3.jpeg) center/cover}
+.band-q{font:800 clamp(2.1rem,5vw,4rem)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;color:#fff;max-width:13em}
+.band-q span{color:var(--soft)}
+.kw{display:block;font:800 clamp(3.4rem,8vw,6rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em;color:transparent;-webkit-text-stroke:2px var(--cobalt);transition:color .35s;margin-bottom:14px}
+.lines>div:hover .kw{color:var(--cobalt)}
+.lines>div{padding:34px 0 30px}
+
+/* photos */
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.js .pic.rv img{transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .pic.rv.in img{transform:none}
+.svc-wrap{border-radius:22px;overflow:hidden;background:var(--ink)}
+.svc-wrap>img{height:300px;object-position:center 35%}
+.svc-wrap .main-svc{border-radius:0;margin:0}
+.banner{position:relative;margin:56px 0 0;border-radius:22px;overflow:hidden;min-height:360px;background:var(--ink)}
+.banner img{position:absolute;inset:0}
+.banner figcaption{position:relative;min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:44px 52px;max-width:540px;color:#fff}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,48,.9) 0%,rgba(11,18,48,.7) 38%,rgba(11,18,48,0) 68%)}
+.banner figcaption{z-index:2}
+.banner b{font:800 clamp(1.6rem,3vw,2.3rem)/1.1 "Bricolage Grotesque",sans-serif;letter-spacing:-.025em}
+.banner span{color:#d7defa}
+@media(max-width:760px){.banner::after{background:rgba(11,18,48,.78)}.banner figcaption{padding:32px 26px}}
+.cbanner{margin:0 0 64px;border-radius:22px;overflow:hidden;height:320px}
+@media(max-width:700px){.cbanner{height:220px;margin-bottom:44px}}
+.to-top{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--orange);color:var(--ink);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(11,18,48,.6);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:60}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#ff8450}
+.to-top:hover svg{animation:nudge .7s ease infinite alternate}
+@keyframes nudge{to{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.js .pic.rv img{transform:none}.to-top:hover svg{animation:none}}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{display:block;width:46px;height:46px}
+.logo span i{font-style:normal;color:var(--orange)}
+
+/* logo tagline */
+.logo .lt{display:flex;flex-direction:column;gap:3px}
+.logo .lt b{font:800 1.65rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}
+.logo .lt small{font:600 .6rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfd8ff}
+@media(max-width:400px){.logo .lt small{letter-spacing:.14em;font-size:.55rem}}
+
+/* how it works: two options */
+.hx{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px;align-items:start}
+.hxc{background:#fff;border:1px solid #c7cfe6;border-top:6px solid var(--cobalt);border-radius:22px;padding:30px 30px 28px}
+.hxc.o2{border-top-color:var(--orange)}
+.hxt{display:inline-block;font:700 .82rem "Bricolage Grotesque",sans-serif;color:var(--cobalt);border:1.5px solid var(--cobalt);border-radius:99px;padding:4px 13px}
+.hxc.o2 .hxt{color:#b4440f;border-color:#b4440f}
+.hxc h3{font-size:1.45rem;letter-spacing:-.02em;margin:14px 0 14px}
+.hxc ol{list-style:none;margin:0;padding:0}
+.hxc li{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.hxc li b{width:30px;height:30px;border-radius:50%;background:var(--cobalt);color:#fff;font:800 .9rem "Bricolage Grotesque",sans-serif;display:flex;align-items:center;justify-content:center}
+.hxc.o2 li b{background:#c24a12}
+.hxc h4{font:700 1.02rem "Bricolage Grotesque",sans-serif;color:var(--ink);margin:0 0 2px}
+.hxc li p{font-size:.93rem;line-height:1.55}
+.hxp{margin-top:16px;background:var(--tint);border-left:4px solid var(--orange);border-radius:0 12px 12px 0;padding:13px 16px;font:600 .98rem/1.4 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.hxl{margin-top:26px;font:700 1rem "Bricolage Grotesque",sans-serif}.hxl a{color:var(--cobalt)}
+@media(max-width:900px){.hx{grid-template-columns:1fr}}
+</style>
 </head>
-
 <body>
-    <!-- Spinner Start -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
-    </div>
-    <!-- Spinner End -->
 
+<div class="top" id="top">
+ <div class="slides" aria-hidden="true"><span></span><span></span><span></span></div>
+ <div class="wrap">
+  <div class="bar">
+   <a class="logo" href="index.html" aria-label="Sourceaz home"><img src="img/logo-mark.png" alt="" width="46" height="46"><span class="lt"><b>Sourceaz<i>.</i></b><small>Source Your Dream</small></span></a>
+   <a class="btn btn-o" href="#contact">Request a Consultation</a>
+   <button class="tog" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html" aria-current="page">Home</a>
+   <a href="outsourced-procurement-management.html">Outsourced Procurement Management</a>
+   <a href="inventory-purchasing-management.html">Inventory &amp; Purchasing Management</a>
+   <a href="supplier-management-cost-reduction.html">Supplier Management &amp; Cost Reduction</a>
+   <a href="global-supplier-sourcing.html">Global Supplier Sourcing</a>
+   <a href="how-it-works.html">How It Works</a>
+   <a href="about.html">About Sourceaz</a>
+   <a href="contact.html">Contact Us</a>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>Your Outsourced Procurement Department</h1>
+    <p class="sub">We manage your purchasing, inventory planning and supplier relationships so you can focus on running your business.</p>
+    <p class="msg">Sourceaz provides professional outsourced procurement management for small and medium-sized businesses. Instead of employing a full-time Purchasing Manager, businesses can outsource their purchasing activities to us for an agreed service fee.</p>
+    <div class="btns"><a class="btn btn-o" href="#contact">Request a Consultation</a><a class="btn btn-l" href="#services">Explore Our Services</a></div>
+   </div>
+   <div class="desk" aria-label="Sample view of a purchasing desk">
+    <div class="desk-h"><b>Your purchasing desk</b><span>Sample view</span></div>
+    <div class="row" data-s="0"><div class="row-t"><div><b>Stock reorder</b><small>Replenishment planned from stock levels</small></div><span class="pill"></span></div><div class="bar2"><i></i></div></div>
+    <div class="row" data-s="1"><div class="row-t"><div><b>Supplier quotation</b><small>Prices compared and negotiated</small></div><span class="pill"></span></div><div class="bar2"><i></i></div></div>
+    <div class="row" data-s="2"><div class="row-t"><div><b>Purchase order</b><small>Prepared and tracked by Sourceaz</small></div><span class="pill"></span></div><div class="bar2"><i></i></div></div>
+    <div class="row" data-s="3"><div class="row-t"><div><b>Delivery follow-up</b><small>Schedule monitored with the supplier</small></div><span class="pill"></span></div><div class="bar2"><i></i></div></div>
+   </div>
+  </div>
+ </div>
+</div>
 
-    <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow border-top border-5 border-primary sticky-top p-0">
-        <a href="index.html" class="navbar-brand bg-primary d-flex align-items-center px-4 px-lg-5">
-		
-		<img src="img/logo.png" style="padding-right:20px"></img> 
-		
-            <h2 class="mb-2 text-white" style="font-family: Sedan SC">Sourceaz</h2>
-			
-			 
-        </a>
-		
-        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-            <div class="navbar-nav ms-auto p-4 p-lg-0">
-                <a href="index.html" class="nav-item nav-link active">Home</a>
-                <a href="about.html" class="nav-item nav-link">About</a>
-                <a href="service.html" class="nav-item nav-link">Services</a>
-                <div class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
-                    <div class="dropdown-menu fade-up m-0">
-                        <a href="brass.html" class="dropdown-item">Brass</a>
-                        <a href="steel.html" class="dropdown-item">Steel</a>
-                        <a href="touch.html" class="dropdown-item">Touchless</a>
-                        <a href="plastic.html" class="dropdown-item">Plastic</a>
-                        <a href="seals.html" class="dropdown-item">Seals</a>
-                        <a href="screw.html" class="dropdown-item">Screw</a>
-						<a href="micro.html" class="dropdown-item">Micro</a>
-                        <a href="packaging.html" class="dropdown-item">Packaging</a>
-                        <a href="ceramic.html" class="dropdown-item">Ceramic</a>
-                        <a href="alloys.html" class="dropdown-item">Alloys</a>
-                        <a href="glass.html" class="dropdown-item">Glass</a>
-                    </div>
-                </div>
-                <a href="contact.html" class="nav-item nav-link">Contact</a>
-                
-                    <a class="nav-item nav-link" href=""><i class="fab fa-facebook-f"></i></a>
-                    <a class="nav-item nav-link" href=""><i class="fa fa-instagram"></i></a>
-                    <a class="nav-item nav-link" href=""><i class="fab fa-linkedin-in"></i></a>
-            </div>
+<main>
 
-        </div>
-    </nav>
-    <!-- Navbar End -->
+<section id="what">
+ <div class="wrap">
+  <h2>What is outsourced procurement?</h2>
+  <p class="statement">Instead of hiring a Purchasing Manager, hand your purchasing to Sourceaz.</p>
+  <div class="cols2">
+   <div class="big"><p>Outsourced procurement means having a dedicated external partner manage your business purchasing without the cost of employing a full-time Purchasing Manager.</p><p>Sourceaz works alongside your business to manage purchasing, stock replenishment, supplier negotiations and order follow-up, so purchasing is easier, more organised and more efficient.</p></div>
+   <div class="pair"><div><b>Without Sourceaz</b>One more salary, and purchasing still competing for your attention.</div><div><b>With Sourceaz</b>An external purchasing department for an agreed monthly fee.</div></div>
+  </div>
+ </div>
+</section>
+<div class="photo-band"><div class="wrap"><p class="band-q">Less time chasing suppliers.<br><span>More time running your business.</span></p></div></div>
 
+<section class="tint">
+ <div class="wrap">
+  <h2>Why outsource your purchasing?</h2>
+  <p style="margin-top:16px;max-width:38em">Managing purchasing, suppliers, stock levels and deliveries takes time and experience. We take that workload off your plate, so you can focus on growing your business.</p>
+  <div class="lines">
+   <div><span class="kw" aria-hidden="true">Cost</span><h3>Reduce employment costs</h3><p>Professional purchasing support without employing a full-time procurement team.</p></div>
+   <div><span class="kw" aria-hidden="true">Time</span><h3>Save time</h3><p>Spend less time chasing suppliers, managing orders and coordinating deliveries.</p></div>
+   <div><span class="kw" aria-hidden="true">Control</span><h3>Better purchasing control</h3><p>Improve stock planning, replenishment and purchasing decisions.</p></div>
+   <div><span class="kw" aria-hidden="true">Price</span><h3>Supplier negotiations</h3><p>Compare suppliers, negotiate pricing and find better purchasing opportunities.</p></div>
+  </div>
+ </div>
+</section>
 
-    <!-- Carousel Start -->
-    <div class="container-fluid p-0 pb-0">
-        <div class="owl-carousel header-carousel position-relative mb-5">
-            <div class="owl-carousel-item position-relative">
-                <img class="img-fluid" src="img/carousel-1.jpg" alt="">
-                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center" style="background: rgba(6, 3, 21, .5);">
-                    <div class="container">
-                        <div class="row justify-content-start">
-                            <div class="col-10 col-lg-8">
-                                <h5 class="text-white text-uppercase mb-3 animated slideInDown">We offer a one-stop shop for all-commercial product sourcing.</h5>
-                                <h1 class="display-3 text-white animated slideInDown mb-4">#1 Place For Your <span class="text-primary">Sourcing</span> Needs</h1>
-                                <p class="fs-5 fw-medium text-white mb-4 pb-2">While most supply companies utilize retailers, distributors, stock product suppliers, overseas trading firms, and factories, we integrate all of these into one.</p>
-                                <a href="contact.html" class="btn btn-secondary py-md-3 px-md-5 me-3 animated slideInLeft">Contact Us</a>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        
-      
-		
-			<div class="owl-carousel-item position-relative">
-                <img class="img-fluid" src="img/carousel-2.jpg" alt="">
-                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center" style="background: rgba(6, 3, 21, .5);">
-                    <div class="container">
-                        <div class="row justify-content-start">
-                            <div class="col-10 col-lg-8">
-                                <h5 class="text-white text-uppercase mb-3 animated slideInDown">Ready to experience smooth sourcing and procurement with Sourceaz?</h5>
-                                <h1 class="display-3 text-white animated slideInDown mb-4">#1 Place For Your <span class="text-primary">Sourcing</span> Needs</h1>
-                                <p class="fs-5 fw-medium text-white mb-4 pb-2">Let our expert team handle your sourcing needs, ensuring top-notch results.</p>
-                                <a href="contact.html" class="btn btn-secondary py-md-3 px-md-5 me-3 animated slideInLeft">Get in Touch</a>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-			</div>	
-		</div>	
-    </div>
-    <!-- Carousel End -->
-	
-	
-	
+<section id="services">
+ <div class="wrap">
+  <h2 style="max-width:14em">Purchasing management first. Sourcing when you need it.</h2>
+  <div class="svc-wrap pic" style="margin-top:44px">
+  <img src="img/bg6.jpeg" alt="Two colleagues reviewing stock and purchasing spreadsheets, with a warehouse visible behind the glass wall" width="1500" height="587" loading="lazy" decoding="async">
+  <div class="main-svc">
+   <div>
+    <h3>Outsourced Procurement Management</h3>
+    <p class="k">Your external purchasing department</p>
+    <p>We manage your ongoing purchasing activities, helping your business keep better control of inventory, suppliers and purchasing requirements.</p>
+    <p class="fee"><b>Service arrangement:</b> agreed monthly management fee.</p>
+    <a class="btn btn-o" href="outsourced-procurement-management.html">Learn more</a>
+   </div>
+   <ul>
+    <li>Inventory monitoring and replenishment planning</li>
+    <li>Purchasing schedules and order management</li>
+    <li>Supplier communication and negotiations</li>
+    <li>Purchase order preparation and tracking</li>
+    <li>Delivery follow-ups</li>
+    <li>Purchasing reports and cost monitoring</li>
+   </ul>
+  </div>
+  </div>
+  <div class="also">
+   <h3 class="t">Also available</h3>
+   <a class="r" href="inventory-purchasing-management.html"><h3>Inventory &amp; Purchasing Planning</h3><p>Stock reviews, reorder planning, purchasing schedules and inventory reporting.</p><span>Learn more</span></a>
+   <a class="r" href="supplier-management-cost-reduction.html"><h3>Supplier Management &amp; Cost Reduction</h3><p>Supplier reviews, quotation comparisons, negotiations and alternative suppliers.</p><span>Learn more</span></a>
+   <a class="r" href="global-supplier-sourcing.html"><h3>Product Sourcing Support</h3><p>Need products sourced locally or overseas? We can manage a sourcing project from supplier selection to warehouse delivery.</p><span>Learn more</span></a>
+  </div>
+  <figure class="pic banner">
+   <img src="img/bg4.jpeg" alt="Two colleagues comparing product samples and materials at a long table, with a world map on the wall behind" width="1500" height="587" loading="lazy" decoding="async">
+   <figcaption><b>Need products sourced as well?</b><span>We can manage sourcing, sampling and delivery to your warehouse, locally or overseas.</span><a class="btn btn-o" href="global-supplier-sourcing.html">Explore sourcing support</a></figcaption>
+  </figure>
+ </div>
+</section>
 
-<!--how it works start-->	
+<section class="tint" id="how">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <p style="margin-top:14px;max-width:40em">Simple, flexible and managed from start to finish. Choose the service that best suits your business.</p>
+  <div class="hx">
+   <div class="hxc"><span class="hxt">Option 1</span><h3>Ongoing Procurement Management</h3><ol><li><b>1</b><div><h4>Understand Your Business</h4><p>We discuss your products, suppliers, purchasing requirements and business objectives.</p></div></li><li><b>2</b><div><h4>Review &amp; Analyse</h4><p>We review your current inventory, suppliers and purchasing processes.</p></div></li><li><b>3</b><div><h4>Develop a Purchasing Plan</h4><p>We establish purchasing schedules, replenishment requirements and supplier management processes.</p></div></li><li><b>4</b><div><h4>Manage Your Purchasing</h4><p>We coordinate suppliers, purchase orders, order progress and delivery schedules.</p></div></li><li><b>5</b><div><h4>Monitor &amp; Improve</h4><p>We provide regular purchasing reports, updates and recommendations.</p></div></li></ol><p class="hxp"><b>Payment:</b> An agreed monthly service fee.</p></div>
+   <div class="hxc o2"><span class="hxt">Option 2</span><h3>End-to-End Procurement</h3><ol><li><b>1</b><div><h4>Understand Your Requirements</h4><p>You provide the product specifications, quantities, quality expectations and target budget.</p></div></li><li><b>2</b><div><h4>Supplier Research &amp; Selection</h4><p>We identify suitable suppliers, compare quotations and negotiate pricing.</p></div></li><li><b>3</b><div><h4>Sampling &amp; Approval</h4><p>We arrange samples and coordinate product testing or approval before proceeding.</p></div></li><li><b>4</b><div><h4>Ordering &amp; Production</h4><p>We coordinate purchase orders, production schedules and supplier communication.</p></div></li><li><b>5</b><div><h4>Quality &amp; Logistics</h4><p>We arrange agreed inspections, freight, shipping, customs and import coordination.</p></div></li><li><b>6</b><div><h4>Warehouse Delivery</h4><p>We coordinate transportation and final delivery to your warehouse, with a procurement cost summary.</p></div></li></ol><p class="hxp"><b>Payment:</b> Agreed staged payments based on project milestones.</p></div>
+  </div>
+  <p class="hxl"><a href="how-it-works.html#payments">See how payments and responsibilities work &rarr;</a></p>
+ </div>
+</section>
 
- <div class="text-center">
- 
-      <div class="container">
-        <div class="row justify-content-center mb-5">
-          <div class="text-center wow fadeInDown" data-wow-delay="0.1s">
-                <h6 class="text-secondary text-uppercase">Source Your Dream</h6>
-                <h1 class="mb-5">HOW IT WORKS</h1>
-            </div>
-        </div>
-        <div class="row">
-         
-          <div class="col-md-6 col-lg-4 mb-5 mb-lg-0 wow fadeInRight" data-wow-delay="0.3s">
-            <div class="how-it-work-item">
-              <span class="number"><i class="fa fa-handshake-o"></i></span>
-              <div class="how-it-work-body">
-                <h2>We Source Products</h2>
-                <p class="mb-5"></p>
-					<div class="p-5	pt-0 text-start">
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Manage End-to-End importing</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Responsible Sourcing</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Guaranteed Lowest Price</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>No Middlemen Margins!</p>
-                         
-                           
-                    </div>
-              </div>
-            </div>
-          </div>
+<section>
+ <div class="wrap">
+  <h2 style="max-width:16em">Built for businesses that buy regularly but don’t need a full-time purchasing team</h2>
+  <ul class="ind">
+   <li>Manufacturing &amp; Engineering</li><li>Plumbing, Tapware &amp; Building Products</li><li>Wholesale &amp; Distribution</li><li>Import &amp; Export Businesses</li><li>Hardware &amp; Industrial Supplies</li><li>Packaging &amp; General Merchandise</li><li>Retail &amp; Product-Based Businesses</li>
+  </ul>
+ </div>
+</section>
 
-          <div class="col-md-6 col-lg-4 mb-5 mb-lg-0 wow fadeInRight" data-wow-delay="0.5s">
-            <div class="how-it-work-item">
-              <span class="number"><i class="fa fa-cubes"></i></span>
-              <div class="how-it-work-body">
-                <h2>We Manufacture</h2>
-                <p class="mb-5"></p>
-					<div class="p-5 pt-0 text-start">
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Quality Control and Inspections</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Cost Efficient</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Excellence in Customer Service</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Highest Quality</p>
-                         
-                           
-                    </div>
-              </div>
-            </div>
-          </div>
+<section class="why">
+ <div class="wrap">
+  <h2 style="margin-bottom:44px">Why choose Sourceaz?</h2>
+  <div class="why-g">
+   <div><h3>Practical purchasing experience</h3><p>We understand day-to-day purchasing, inventory, supplier relationships and order coordination.</p></div>
+   <div><h3>Cost-conscious approach</h3><p>We compare quotations, negotiate with suppliers and look for ways to improve purchasing costs.</p></div>
+   <div><h3>Flexible and scalable support</h3><p>Our services adjust to your business size, workload and changing needs.</p></div>
+   <div><h3>Local and international suppliers</h3><p>When you need new suppliers, we can source them locally and overseas.</p></div>
+  </div>
+ </div>
+</section>
 
-          <div class="col-md-6 col-lg-4 mb-5 mb-lg-0 wow fadeInRight" data-wow-delay="0.7s">
-            <div class="how-it-work-item">
-              <span class="number"><i class="fa fa-truck"></i></span>
-              <div class="how-it-work-body">
-                <h2>We Deliver to You</h2>
-                <p class="mb-5"></p>
-					<div class="p-5 pt-0 text-start">
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Warehousing</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Freight and Handling</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>Zero Risk Procurement	</p>
-                            <p style="padding-left: 40px;"><i class="fa fa-check-square-o text-success me-3"></i>On Time Delivery </p>
-                         
-                           
-                    </div>
-              </div>
-            </div>
-          </div>
-		  
-		  
+<section id="contact">
+ <div class="wrap">
+  <figure class="pic cbanner"><img src="img/bg5.jpeg" alt="Three colleagues around a table reviewing documents and a laptop in a glass-walled meeting room" width="1500" height="587" loading="lazy" decoding="async"></figure>
+  <div class="split">
+  <div>
+   <h2>Ready to simplify your purchasing?</h2>
+   <p style="margin-top:18px">Whether you need ongoing procurement management or a complete sourcing-to-warehouse solution, Sourceaz is ready to support your business. Let’s discuss your purchasing requirements.</p>
+   <div class="det"><a href="mailto:info@sourceaz.biz">info@sourceaz.biz</a><a href="tel:1300089357">1300 089 357</a><a href="https://www.sourceaz.biz">www.sourceaz.biz</a></div>
+   <div class="next"><h3>What happens next</h3><ol><li>We reply to your enquiry.</li><li>We talk through your purchasing needs in a consultation.</li><li>We recommend a scope of work and an agreed fee.</li></ol></div>
+  </div>
+  <form action="https://api.web3forms.com/submit" method="POST" data-enquiry>
+   <div class="f"><label for="n">Name *</label><input id="n" name="name" required autocomplete="name"></div>
+   <div class="f"><label for="c">Company name</label><input id="c" name="company" autocomplete="organization"></div>
+   <div class="f"><label for="e">Email *</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+   <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="f"><label for="t">Type of business</label><select id="t" name="business_type"><option value="">Select your industry</option><option>Manufacturing &amp; Engineering</option><option>Plumbing, Tapware &amp; Building Products</option><option>Wholesale &amp; Distribution</option><option>Import &amp; Export</option><option>Hardware &amp; Industrial Supplies</option><option>Packaging &amp; General Merchandise</option><option>Retail &amp; Product-Based</option><option>Other</option></select></div>
+   <div class="f"><label for="s">What procurement support do you need?</label><select id="s" name="support_needed"><option value="">Select a service</option><option>Ongoing procurement management</option><option>Inventory &amp; purchasing planning</option><option>Supplier management &amp; cost reduction</option><option>Product sourcing support</option><option>Not sure yet</option></select></div>
+   <div class="f full"><label for="m">Message</label><textarea id="m" name="message" rows="4" placeholder="What does your business buy, and how often?"></textarea></div>
+   <button class="btn btn-o" type="submit">Request a Procurement Consultation</button>
+   <p class="note">* Required. We reply to every enquiry and use your details only to respond.</p>
+  </form>
+  </div>
+ </div>
+</section>
 
-        </div>
-      </div>
- <!--
-	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" style="margin-top: -280px;">
-	<path fill="#51CFED" fill-opacity="1" d="M0,224L80,218.7C160,213,320,203,480,218.7C640,235,800,277,960,272C1120,267,1280,213,1360,186.7L1440,160L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z">
-	</path>
-	</svg> -->
-	
-	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" style="margin-top: -250px;"><path fill="#51CFED" fill-opacity="1" d="M0,256L60,256C120,256,240,256,360,245.3C480,235,600,213,720,218.7C840,224,960,256,1080,256C1200,256,1320,224,1380,208L1440,192L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"></path></svg>
-  
-	
-	</div>
-	
-<!--how it works end-->	
+</main>
+<footer><div class="wrap"><span>© Sourceaz. All rights reserved.</span><span>1300 089 357 · info@sourceaz.biz</span></div></footer>
 
+<a class="to-top" href="#top" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></a>
 
-    <!-- Products Start -->
-	
-    <div class="container-xxl py-5" id="sourcing" name="sourcing">
-        <div class="container py-5">
-            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
-                <h6 class="text-secondary text-uppercase">Our Services</h6>
-                <h1 class="mb-5">Our Sourcing Speciality</h1>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/brass.jpg" alt="">
-                        </div>
-                        <h4 class="mb-3">Brass components</h4>
-                        <p>We source high quality brass hot forging, moulding and precision machining services, all under the same roof</p>
-                        <a class="btn-slide mt-2" href="brass.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/steel.jpg" alt="">
-                        </div>
-                        <h4 class="mb-3">Stainless steel</h4>
-                        <p style="padding-bottom: 25px;">We offer variety of stainless steel options to suit any specifications or requirements.</p>
-                        <a class="btn-slide mt-2" href="steel.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.7s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/touch.jpg" alt="">  
-                        </div>
-                        <h4 class="mb-3">Touchless products</h4>
-                        <p>Operated by advanced motion sensor technology, these futuristic products turn on and off with just a wave of your hand.</p>
-                        <a class="btn-slide mt-2" href="touch.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/molding.jpg" alt="">
-                        </div>
-                        <h4 class="mb-3">Plastic injection Molding</h4>
-                        <p>From automotive to home appliances and medical devices, components in a variety of plastics are used to protect, enhance and build a huge range of products.</p>
-                        <a class="btn-slide mt-2" href="plastic.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/rings.jpg" alt="">
-                        </div>
-                        <h4 class="mb-3">Seals and O-rings</h4>
-                        <p style="padding-bottom: 66px;">We source top most quality seals and O rings.</p>
-                        <a class="btn-slide mt-2" href="seals.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.7s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/screw.jpeg" alt="">
-                        </div>
-                        <h4 class="mb-3">Screw and Fasteners</h4>
-                        <p style="padding-bottom: 44px;">We source top quality fasteners and fixing for all your industrial and construction needs.</p>
-                        <a class="btn-slide mt-2" href="screw.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-				
-				<div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/micro.jpg" alt="">
-                        </div>
-                        <h4 class="mb-3">Micro Precision Machining</h4>
-                        <p style="padding-bottom: 33px;">We specialize in sourcing miniature components.</p>
-                        <a class="btn-slide mt-2" href="micro.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
+<script>
+(function(){
+  var tt=document.querySelector(".to-top");
+  function chk(){tt.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  var t=document.querySelector('.tog'),n=document.getElementById('nav');
+  t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
 
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/about.jpg" alt="">
-                        </div>
-                        <h4 class="mb-3">Packaging and Marketing Materials </h4>
-                        <p>We specialize in sourcing high-quality packaging solutions for every industry.</p>
-                        <a class="btn-slide mt-2" href="packaging.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-				
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.7s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/ceramic-mugs.png" alt="">
-                        </div>
-                        <h4 class="mb-3">Ceramic Products</h4>
-                        <p style="padding-bottom: 26px;">We source high-end ceramic products ranging from classic to modern designs.</p>
-                        <a class="btn-slide mt-2" href="ceramic.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/brazing.png" alt="">
-                        </div>
-                        <h4 class="mb-3">Brazing Alloys</h4>
-                        <p style="padding-bottom: 22px;">We source top-quality brazing solutions</p>
-                        <a class="btn-slide mt-2" href="alloys.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            <img class="img-fluid" src="img/glass-acc.png" alt="">
-                        </div>
-                        <h4 class="mb-3">Glass Products</h4>
-                        <p >We source a wide range of top-quality glass at reasonable prices for all industries.</p>
-                        <a class="btn-slide mt-2" href="glass.html"><i class="fa fa-arrow-right"></i><span>Explore More</span></a>
-                    </div>
-                </div>
-				
-				<div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.7s">
-                    <div class="service-item p-4">
-                        <div class="overflow-hidden mb-4">
-                            
-                        </div>
-						  <h6 class="text-secondary text-uppercase mb-3" style="padding-bottom: 10px;">Get in Touch</h6>
-                    <h1 class="mb-4">Contact For Any Query</h1>
-                        <h5 class="mb-3" style="padding-bottom: 20px;">Didn’t see the product you were looking for?</h4>
-                        <p style="padding-bottom: 10px;">Contact our team today to find out how we can make your vision a reality.</p>
-						<p style="padding-bottom: 10px;">Whether you need OEM / ODM , We are happy to offer you professional solutions.</p>
-						<p style="padding-bottom: 10px;">Please let us know your requirements, and we will do our utmost to serve you.</p>
-                        <a class="btn-slide mt-2" href="contact.html"><i class="fa fa-arrow-right"></i><span>Contact Us</span></a>
-                    </div>
-                </div>
-				
-				
-            </div>
-        </div>
-    </div>
-	
-    <!-- Products End -->
-	
-
-	
-	
-	<!-- About Us-->
-    <div class="container-fluid overflow-hidden py-5 px-lg-0">
-        <div class="container feature py-5 px-lg-0">
-            <div class="row g-5 mx-lg-0">
-                <div class="col-lg-6 feature-text wow fadeInLeft" data-wow-delay="0.1s">
-                    <h6 class="text-secondary text-uppercase mb-3">About Us</h6>
-                    <h1 class="mb-5">We Are Trusted Sourcing Company Since 2020</h1>
-                    <div class="d-flex mb-5 wow fadeInLeft" data-wow-delay="0.3s" style="padding-left: 7px;">
-                        <i class="fa fa-globe text-primary fa-3x flex-shrink-0"></i>
-                        <div class="ms-4">
-                            <h5>Worldwide Service</h5>
-                            <p class="mb-0">Sourceaz has offered a unique combination of expertise as both a supplier and a manufacturer, providing an end-to-end service for businesses across the world, from entrepreneurial start-ups to global corporations.</p>
-                        </div>
-                    </div>
-                    <div class="d-flex mb-5 wow fadeInLeft" data-wow-delay="0.5s">
-                        <i class="fa fa-cube text-primary fa-3x flex-shrink-0"></i>
-                        <div class="ms-4">
-                            <h5>For business start-ups</h5>
-                            <p class="mb-0">Sourcing can be a daunting task due to the far distance, cultural differences, language barriers, legal difficulties, and business risks. By appointing a verified sourcing agent, they can source products from all around the globe successfully, as it reduces hassle and lets them stay focused on their primary goals. </p>
-                        </div>
-                    </div>
-                    <div class="d-flex mb-5 wow fadeInLeft" data-wow-delay="0.7s">
-                        <i class="fa fa-thumbs-up text-primary fa-3x flex-shrink-0"></i>
-                        <div class="ms-4">
-                            <h5>Quality Products</h5>
-                            <p class="mb-0">We guarantee that the products you order will be manufactured and delivered on time and at the quality, you expect, as we have QC inspectors to ensure your orders are manufactured according to standards.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 pe-lg-0 wow fadeInRight" data-wow-delay="0.1s" style="min-height: 400px;">
-                    <div class="position-relative h-100">
-                        <img class="position-absolute img-fluid w-100 h-100" src="img/warehouse.jpg" style="object-fit: cover;" alt="">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- About Us End -->
-	
-
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" style="margin-top: -280px"><path fill="#51CFED" fill-opacity="1" d="M0,192L26.7,197.3C53.3,203,107,213,160,208C213.3,203,267,181,320,181.3C373.3,181,427,203,480,224C533.3,245,587,267,640,272C693.3,277,747,267,800,256C853.3,245,907,235,960,213.3C1013.3,192,1067,160,1120,154.7C1173.3,149,1227,171,1280,181.3C1333.3,192,1387,192,1413,192L1440,192L1440,320L1413.3,320C1386.7,320,1333,320,1280,320C1226.7,320,1173,320,1120,320C1066.7,320,1013,320,960,320C906.7,320,853,320,800,320C746.7,320,693,320,640,320C586.7,320,533,320,480,320C426.7,320,373,320,320,320C266.7,320,213,320,160,320C106.7,320,53,320,27,320L0,320Z"></path></svg>
-    <!-- Footer Start -->
-    <div class="container-fluid bg-dark text-light footer pt-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container py-5">
-            <div class="row g-5">
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Contact Us</h4>
-                    <p class="mb-2"><i class="fa fa-phone me-3"></i>1300089357</p>
-                 <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@sourceaz.biz</p>
-                    <div class="d-flex pt-2">
-                        
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-instagram"></i></a>
-                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">Services</h4>
-                    <a class="btn btn-link" href="brass.html">Brass Components</a>
-                    <a class="btn btn-link" href="steel.html">Stainless Steel</a>
-                    <a class="btn btn-link" href="touch.html">Touchless Products</a>
-                    <a class="btn btn-link" href="plastic.html">Plastic Injection Molding</a>
-                    
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">&nbsp</h4>
-                    <a class="btn btn-link" href="seals.html">Seals and O-rings</a>
-                    <a class="btn btn-link" href="screw.html">Screw and Fasteners</a>
-                    <a class="btn btn-link" href="micro.html">Micro Precision Machining</a>
-                    <a class="btn btn-link" href="packaging.html">Packaging & Marketing Materials</a>
-               
-                </div>
-                <div class="col-lg-3 col-md-6">
-                    <h4 class="text-light mb-4">&nbsp</h4>
-                    <a class="btn btn-link" href="ceramic.html">Ceramic Products</a>
-                    <a class="btn btn-link" href="alloys.html">Brazing Alloys</a>
-                    <a class="btn btn-link" href="glass.html">Glass Products</a>
-               
-                </div>
-            
-            </div>
-        </div>
-        <div class="container">
-            <div class="copyright">
-                <div class="row">
-                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom" href="#">Sourceaz</a>, All Right Reserved.
-                    </div>
-                   
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Footer End -->
-
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-0 back-to-top"><i class="bi bi-arrow-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+  var map=[['.hxc','',null],['#what h2','',0],['.statement','',1],['.band-q','',0],['.cols2 .big','',1],['.pair','z',2],['.tint:not(#how) h2','',0],['.tint:not(#how) .wrap>p','',1],['.lines>div','',null],
+   ['#services h2','',0],['.svc-wrap','',1],['.banner','',0],['.cbanner','',0],['.main-svc li','l',null],['.also h3.t','',0],['.also a.r','l',null],
+   ['#how h2','',0],['#how .wrap>p','',1],['.steps li','',null],['.pay','',0],['section:not(.tint):not(.why) .ind','',0],['.ind li','z',null],
+   ['.why h2','',0],['.why-g>div','l',null],['#contact h2','',0],['#contact .split>div:first-child>p','',1],['.det','',2],['.next','',3],['form','',1]];
+  if('IntersectionObserver' in window){
+   var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -50px 0px'});
+   map.forEach(function(m){document.querySelectorAll(m[0]).forEach(function(el,i){
+     el.classList.add('rv');if(m[1])el.classList.add(m[1]);
+     el.style.setProperty('--d',((m[2]===null?i:m[2])*0.12)+'s');io.observe(el)})});
+   var st=document.querySelector('.steps');if(st)io.observe(st);
+  }else{document.documentElement.classList.remove('js')}
+  var L=['Needs your approval','Ordered','On the way','Delivered'],rows=[].slice.call(document.querySelectorAll('.row'));
+  function draw(r){var s=+r.dataset.s,p=r.querySelector('.pill'),b=r.querySelector('.bar2 i');
+    p.textContent=L[s];p.className='pill s'+s;b.style.width=(s+1)*25+'%';b.className=s===3?'d':''}
+  rows.forEach(draw);
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var k=0;setInterval(function(){var r=rows[k%rows.length];r.dataset.s=(+r.dataset.s+1)%4;draw(r);k++},1800);
+})();
+</script>
+<script src="js/enquiry.js" defer></script>
 </body>
-
 </html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supplier Management &amp; Cost Reduction | Sourceaz</title>
+<meta name="description" content="Sourceaz manages your suppliers and looks for savings: supplier negotiations, quotation comparisons, supplier performance reviews, alternative suppliers and cost-saving opportunities.">
+<link rel="canonical" href="https://sourceaz.biz/supplier-management-cost-reduction.html">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cobalt:#1B3FBF;--cobalt-d:#142F94;--ink:#0B1230;--text:#273050;--tint:#EEF1F9;--line:#D9DEEC;--orange:#FF6B2C;--green:#1E9E6A;--soft:#A9B8EE}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font:400 1.06rem/1.75 "Source Serif 4",Georgia,serif;color:var(--text);background:#fff}
+h1,h2,h3,h4,.ui,button,label,nav a,.btn{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.12;letter-spacing:-.02em}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{padding:96px 0}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em}
+.btn{display:inline-block;padding:15px 26px;border-radius:8px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--orange);color:var(--ink)}.btn-o:hover{background:#ff8450}
+.btn-l{border-color:rgba(255,255,255,.55);color:#fff}.btn-l:hover{background:rgba(255,255,255,.12)}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:28px}section{padding:72px 0}}
+
+/* header + hero */
+.top{background:var(--cobalt);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-top:22px}
+.logo{font:800 1.7rem "Bricolage Grotesque",sans-serif;letter-spacing:-.04em;color:#fff;text-decoration:none}
+.bar .btn{padding:10px 20px;font-size:.95rem}
+.tog{display:none;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+nav{display:flex;justify-content:space-between;gap:14px;margin-top:18px;padding:14px 0;border-top:1px solid rgba(255,255,255,.22)}
+nav a{color:#dbe3ff;text-decoration:none;font-size:.84rem;font-weight:500;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+@media(max-width:1400px){.tog{display:block}.bar .btn{display:none}
+ nav{display:none;flex-direction:column;gap:0;margin-top:14px}nav.open{display:flex}
+ nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:1rem}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding:70px 0 100px}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5.6vw,4.4rem);font-weight:800;letter-spacing:-.035em;max-width:11em}
+.hero .sub{font:500 1.3rem/1.5 "Bricolage Grotesque",sans-serif;color:#fff;margin-top:26px;max-width:30em}
+.hero .msg{margin-top:16px;color:var(--soft);max-width:34em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:48px;padding:50px 0 72px}}
+
+/* purchasing desk (hero centrepiece) */
+.desk{background:#fff;border-radius:16px;padding:22px;box-shadow:0 30px 60px -30px rgba(5,10,50,.7);color:var(--ink)}
+.desk-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.desk-h b{font:700 1.05rem "Bricolage Grotesque",sans-serif}
+.desk-h span{font-size:.82rem;color:#6a7396}
+.row{padding:14px 0;border-top:1px solid var(--line)}
+.row-t{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.row-t b{font:700 .98rem "Bricolage Grotesque",sans-serif}
+.row small{display:block;color:#6a7396;font-size:.85rem;line-height:1.4}
+.pill{font:700 .78rem "Bricolage Grotesque",sans-serif;padding:5px 11px;border-radius:99px;white-space:nowrap;transition:background .4s,color .4s}
+.s0{background:#FFE3D4;color:#9a3300}.s1{background:#DCE4FF;color:var(--cobalt-d)}.s2{background:#DCE4FF;color:var(--cobalt-d)}.s3{background:#D5F2E5;color:#0f6b46}
+.bar2{height:4px;background:var(--tint);border-radius:4px;margin-top:10px;overflow:hidden}
+.bar2 i{display:block;height:100%;width:25%;background:var(--cobalt);border-radius:4px;transition:width .8s ease,background .4s}
+.bar2 i.d{background:var(--green)}
+
+/* what is */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pair div{padding:22px 24px}.pair div+div{background:var(--tint);border-left:1px solid var(--line)}
+.pair b{display:block;font:700 .9rem "Bricolage Grotesque",sans-serif;color:var(--ink);margin-bottom:6px}
+.big p+p{margin-top:16px}
+@media(max-width:600px){.pair{grid-template-columns:1fr}.pair div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* why outsource */
+.tint{background:var(--tint)}
+.lines>div{padding:26px 0;border-top:1px solid #c7cfe6;display:grid;grid-template-columns:240px 1fr;gap:24px}
+.lines>div:last-child{border-bottom:1px solid #c7cfe6}
+@media(max-width:700px){.lines>div{grid-template-columns:1fr;gap:6px}}
+
+/* services */
+.main-svc{background:var(--ink);color:#c4cbe6;border-radius:22px;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.main-svc h3{color:#fff;font-size:1.9rem;letter-spacing:-.02em}
+.main-svc .k{font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--orange);margin:6px 0 16px}
+.main-svc ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.main-svc li{padding-left:28px;position:relative;color:#fff}
+.main-svc li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:8px;border:solid var(--orange);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.fee{margin-top:22px;padding-top:18px;border-top:1px solid #2b3560;color:#fff}
+.main-svc .btn{margin-top:22px}
+@media(max-width:900px){.main-svc{grid-template-columns:1fr;padding:32px 26px;gap:28px}}
+.also h3.t{margin:64px 0 8px;font-size:1.05rem;color:#4a5378}
+.also a.r{display:grid;grid-template-columns:300px 1fr 110px;gap:24px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;transition:background .2s,padding .2s}
+.also a.r:last-child{border-bottom:1px solid var(--line)}
+.also a.r:hover{background:var(--tint);padding-left:14px;padding-right:14px}
+.also a.r span{font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--cobalt);text-align:right}
+@media(max-width:800px){.also a.r{grid-template-columns:1fr;gap:4px}.also a.r span{text-align:left}}
+
+/* steps */
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:19px;height:2px;background:var(--line)}
+.steps li{position:relative}
+.steps .n{position:relative;display:flex;width:40px;height:40px;border-radius:50%;background:var(--cobalt);color:#fff;font:800 1rem "Bricolage Grotesque",sans-serif;align-items:center;justify-content:center;box-shadow:0 0 0 8px #fff}
+.steps h3{font-size:1.05rem;margin:16px 0 6px}
+.steps p{font-size:.95rem;line-height:1.6}
+.pay{margin-top:40px;font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+@media(max-width:900px){.steps{grid-template-columns:1fr;gap:28px}.steps::before{left:19px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .steps li{padding-left:64px}.steps .n{position:absolute;left:0;top:0}.steps h3{margin-top:6px}}
+
+/* industries */
+.ind{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px 12px}
+.ind li{font:500 1.15rem "Bricolage Grotesque",sans-serif;color:var(--ink);padding:10px 20px;border:2px solid var(--cobalt);border-radius:99px}
+
+/* why choose */
+.why{background:var(--cobalt);color:var(--soft)}
+.why h2{color:#fff}
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.why-g div{padding:26px 0;border-top:1px solid rgba(255,255,255,.25)}
+.why-g h3{color:#fff;margin-bottom:6px}
+@media(max-width:800px){.why-g{grid-template-columns:1fr}}
+
+/* contact */
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label{font-weight:700;font-size:.9rem;color:var(--ink)}
+input,select,textarea{width:100%;padding:13px 14px;font:inherit;font-size:1rem;border:1.5px solid #c7cfe6;border-radius:8px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:3px solid #c3cff7;border-color:var(--cobalt)}
+form .btn{grid-column:1/-1;font-size:1.1rem;padding:18px}
+.note{grid-column:1/-1;font-size:.88rem;color:#58618a}
+.det{margin-top:26px;display:grid;gap:6px;font-family:"Bricolage Grotesque",sans-serif;font-weight:500}
+.det a{color:var(--cobalt)}
+@media(max-width:560px){form{grid-template-columns:1fr;padding:22px}}
+footer{background:var(--ink);color:#9aa4cc;padding:30px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* background photos */
+.top{position:relative;overflow:hidden}
+.top>.wrap{position:relative;z-index:1;max-width:1360px}
+.slides{position:absolute;inset:0;z-index:0;background:var(--cobalt-d)}
+.slides span{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:bgfade 18s infinite}
+.slides span:nth-child(1){background-image:url(img/bg1.jpeg)}
+.slides span:nth-child(2){background-image:url(img/bg2.jpeg);animation-delay:6s}
+.slides span:nth-child(3){background-image:url(img/bg3.jpeg);animation-delay:12s}
+.slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,47,148,.95) 0%,rgba(27,63,191,.82) 55%,rgba(27,63,191,.7) 100%)}
+@keyframes bgfade{0%{opacity:0}7%{opacity:1}33%{opacity:1}40%{opacity:0}100%{opacity:0}}
+.why{background:linear-gradient(rgba(27,63,191,.92),rgba(27,63,191,.92)),url(img/bg2.jpeg) center/cover var(--cobalt)}
+@media(prefers-reduced-motion:reduce){.slides span{animation:none}.slides span:first-child{opacity:1}}
+
+/* layout fixes */
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:34px;align-items:start}
+.cols2 .pair{margin-top:0}
+@media(max-width:900px){.cols2{grid-template-columns:1fr;gap:28px}}
+.lines{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:40px;border-bottom:1px solid #c7cfe6}
+.lines>div{display:block;padding:26px 0}
+.lines>div:last-child{border-bottom:0}
+.lines h3{margin-bottom:6px}
+@media(max-width:700px){.lines{grid-template-columns:1fr}}
+.next{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.next ol{margin:12px 0 0;padding-left:22px;display:grid;gap:6px}
+
+/* motion */
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fromR{from{opacity:0;transform:translateX(60px) rotate(1.5deg)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.1)}}
+.slides span{animation:bgfade 18s infinite,zoom 24s ease-in-out infinite alternate}
+.hero>div:first-child>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero>div:first-child>:nth-child(2){animation-delay:.15s}.hero>div:first-child>:nth-child(3){animation-delay:.3s}.hero>div:first-child>:nth-child(4){animation-delay:.45s}
+.desk{animation:fromR 1.1s cubic-bezier(.2,.7,.2,1) .4s both}
+.btn-o{position:relative;overflow:hidden}
+.btn-o::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out 2s infinite}
+@keyframes shine{0%,60%{left:-70%}100%{left:130%}}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.l{transform:translateX(-40px)}
+.js .rv.z{transform:scale(.85)}
+.js .rv.in{opacity:1;transform:none}
+.js .steps::before{transform:scaleX(0);transform-origin:left;transition:transform 1.4s ease .2s}
+.js .steps.in::before{transform:scaleX(1)}
+@media(max-width:900px){.js .steps::before{transform:scaleY(0);transform-origin:top}.js .steps.in::before{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){
+ .js .rv{opacity:1;transform:none;transition:none}
+ .js .steps::before{transform:none}
+ .hero>div:first-child>*,.desk,.btn-o::after{animation:none}
+ .slides span{animation:none}.slides span:first-child{opacity:1}}
+
+/* more energy in the white areas */
+.statement{font:800 clamp(1.7rem,3.6vw,2.9rem)/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;color:var(--cobalt);max-width:19em;margin:22px 0 48px}
+.pair{border:0;gap:14px;background:none;overflow:visible}
+.pair div{border-radius:14px;border:1px solid var(--line)}
+.pair div+div{background:var(--cobalt);color:#fff;border:0;border-left:0;transform:translateY(-10px);box-shadow:0 26px 40px -24px rgba(27,63,191,.85)}
+.pair div+div b{color:var(--orange)}
+.photo-band{padding:120px 0;background:linear-gradient(100deg,rgba(11,18,48,.9) 15%,rgba(20,47,148,.7)),url(img/bg3.jpeg) center/cover}
+.band-q{font:800 clamp(2.1rem,5vw,4rem)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;color:#fff;max-width:13em}
+.band-q span{color:var(--soft)}
+.kw{display:block;font:800 clamp(3.4rem,8vw,6rem)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.045em;color:transparent;-webkit-text-stroke:2px var(--cobalt);transition:color .35s;margin-bottom:14px}
+.lines>div:hover .kw{color:var(--cobalt)}
+.lines>div{padding:34px 0 30px}
+
+/* photos */
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.js .pic.rv img{transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .pic.rv.in img{transform:none}
+.svc-wrap{border-radius:22px;overflow:hidden;background:var(--ink)}
+.svc-wrap>img{height:300px;object-position:center 35%}
+.svc-wrap .main-svc{border-radius:0;margin:0}
+.banner{position:relative;margin:56px 0 0;border-radius:22px;overflow:hidden;min-height:360px;background:var(--ink)}
+.banner img{position:absolute;inset:0}
+.banner figcaption{position:relative;min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:44px 52px;max-width:540px;color:#fff}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,48,.9) 0%,rgba(11,18,48,.7) 38%,rgba(11,18,48,0) 68%)}
+.banner figcaption{z-index:2}
+.banner b{font:800 clamp(1.6rem,3vw,2.3rem)/1.1 "Bricolage Grotesque",sans-serif;letter-spacing:-.025em}
+.banner span{color:#d7defa}
+@media(max-width:760px){.banner::after{background:rgba(11,18,48,.78)}.banner figcaption{padding:32px 26px}}
+.cbanner{margin:0 0 64px;border-radius:22px;overflow:hidden;height:320px}
+@media(max-width:700px){.cbanner{height:220px;margin-bottom:44px}}
+.to-top{position:fixed;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;background:var(--orange);color:var(--ink);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(11,18,48,.6);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .3s,transform .3s,visibility .3s,background .2s;z-index:60}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#ff8450}
+.to-top:hover svg{animation:nudge .7s ease infinite alternate}
+@keyframes nudge{to{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.js .pic.rv img{transform:none}.to-top:hover svg{animation:none}}
+
+/* supplier page */
+.sh{background:#fff;padding:56px 0 100px;text-align:center}
+.crumb2{font:500 .92rem "Bricolage Grotesque",sans-serif;color:#58618a}
+.crumb2 a{color:var(--cobalt);text-decoration:none}.crumb2 a:hover{text-decoration:underline}.crumb2 span{margin:0 9px}
+.sh h1{font-size:clamp(2.4rem,5.4vw,4.4rem);font-weight:800;letter-spacing:-.04em;margin:18px auto 22px;max-width:12em}
+.lead2{font-size:1.15rem;max-width:36em;margin:0 auto}
+.sh .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+.btn-d{border-color:var(--ink);color:var(--ink)}.btn-d:hover{background:var(--tint)}
+.trio{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:20px;align-items:end;margin-top:64px}
+.trio figure{margin:0;border-radius:24px;overflow:hidden}
+.trio img{display:block;width:100%;height:100%;object-fit:cover}
+.trio .a,.trio .c{height:300px}.trio .b{height:410px}
+.trio .a img{object-position:72% 72%}.trio .b img{object-position:68% 80%}.trio .c img{object-position:30% 72%}
+@media(max-width:800px){.trio{grid-template-columns:1fr;gap:14px;margin-top:44px}.trio .a,.trio .b,.trio .c{height:230px}}
+.sh>.wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.sh>.wrap>:nth-child(2){animation-delay:.1s}.sh>.wrap>:nth-child(3){animation-delay:.2s}.sh>.wrap>:nth-child(4){animation-delay:.3s}.sh>.wrap>:nth-child(5){animation-delay:.4s}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:46px}
+.bc{border-radius:22px;padding:36px;position:relative;overflow:hidden}
+.b1{grid-column:span 7;background:var(--cobalt);color:#dbe3ff;--tk:var(--orange)}
+.b2{grid-column:span 5;background:#fff;border:1px solid #c7cfe6;--tk:var(--green)}
+.b3{grid-column:span 5;background:#fff;border:1px solid #c7cfe6;padding:0;--tk:var(--green)}
+.b4{grid-column:span 7;background:var(--ink);color:#c4cbe6;padding:0;display:grid;grid-template-columns:1.1fr .9fr;--tk:var(--orange)}
+.b5{grid-column:span 12;background:var(--orange);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;--tk:var(--ink)}
+.bc .no{font:800 .95rem "Bricolage Grotesque",sans-serif;opacity:.75}
+.bc h3{font-size:1.65rem;margin:6px 0 4px;letter-spacing:-.02em}
+.b1 h3,.b4 h3{color:#fff}
+.bc .k{font:700 1.05rem "Bricolage Grotesque",sans-serif;margin:0 0 12px}
+.b1 .k,.b4 .k{color:var(--orange)}.b2 .k,.b3 .k{color:var(--cobalt)}
+.bl{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px;font-size:.96rem}
+.bl li{position:relative;padding-left:26px}
+.bl li::before{content:"";position:absolute;left:1px;top:.45em;width:13px;height:7px;border:solid var(--tk);border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.b3 .pic{height:210px}.b3 .in2{padding:30px 36px 36px}
+.b4 .in2{padding:36px}.b4 .pic{height:100%;min-height:280px}
+.b5 h3{font-size:2rem}
+.qs{margin-top:22px;display:grid;gap:12px}
+.qs div{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:center;font:600 .88rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.qs i{display:block;height:16px;border-radius:9px;background:#c9d2f2;position:relative}
+.qs .best i{background:var(--green)}
+.qs .best i::after{content:"Lowest price";position:absolute;left:calc(100% + 10px);top:-2px;font:700 .8rem "Bricolage Grotesque",sans-serif;color:var(--green);white-space:nowrap}
+.qs .best i{margin-right:96px}
+.qs small{display:block;font:500 .78rem "Source Serif 4",serif;color:#6a7396;margin-top:2px}
+@media(max-width:960px){.bento{grid-template-columns:1fr}.b1,.b2,.b3,.b4,.b5{grid-column:auto}.b4{grid-template-columns:1fr}.b4 .pic{min-height:220px;order:-1}.b5{grid-template-columns:1fr;gap:10px}.bc{padding:28px}}
+.chev{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.chev li{background:var(--cobalt);color:#dbe3ff;padding:30px 44px 30px 54px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 50%,calc(100% - 26px) 100%,0 100%,26px 50%);min-height:210px}
+.chev li:first-child{clip-path:polygon(0 0,calc(100% - 26px) 0,100% 50%,calc(100% - 26px) 100%,0 100%);padding-left:34px;border-radius:14px 0 0 14px}
+.chev li:last-child{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,26px 50%);border-radius:0 14px 14px 0;padding-right:30px}
+.chev b{display:block;font:800 2.6rem/1 "Bricolage Grotesque",sans-serif;color:var(--orange);margin-bottom:10px}
+.chev h3{color:#fff;font-size:1.15rem;margin-bottom:6px}
+.chev p{font-size:.95rem;line-height:1.55}
+@media(max-width:960px){.chev{grid-template-columns:1fr 1fr;gap:12px}.chev li,.chev li:first-child,.chev li:last-child{clip-path:none;border-radius:16px;padding:26px;min-height:0}}
+@media(max-width:560px){.chev{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sh>.wrap>*{animation:none}}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{display:block;width:46px;height:46px}
+.logo span i{font-style:normal;color:var(--orange)}
+
+/* logo tagline */
+.logo .lt{display:flex;flex-direction:column;gap:3px}
+.logo .lt b{font:800 1.65rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}
+.logo .lt small{font:600 .6rem/1 "Bricolage Grotesque",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#cfd8ff}
+@media(max-width:400px){.logo .lt small{letter-spacing:.14em;font-size:.55rem}}
+</style>
+</head>
+<body>
+
+<div class="top" id="top">
+ <div class="wrap">
+  <div class="bar">
+   <a class="logo" href="index.html" aria-label="Sourceaz home"><img src="img/logo-mark.png" alt="" width="46" height="46"><span class="lt"><b>Sourceaz<i>.</i></b><small>Source Your Dream</small></span></a>
+   <a class="btn btn-o" href="#contact">Request a Consultation</a>
+   <button class="tog" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html">Home</a>
+   <a href="outsourced-procurement-management.html">Outsourced Procurement Management</a>
+   <a href="inventory-purchasing-management.html">Inventory &amp; Purchasing Management</a>
+   <a href="supplier-management-cost-reduction.html" aria-current="page">Supplier Management &amp; Cost Reduction</a>
+   <a href="global-supplier-sourcing.html">Global Supplier Sourcing</a>
+   <a href="how-it-works.html">How It Works</a>
+   <a href="about.html">About Sourceaz</a>
+   <a href="contact.html">Contact Us</a>
+  </nav>
+ </div>
+</div>
+
+<section class="sh">
+ <div class="wrap">
+  <p class="crumb2"><a href="index.html">Home</a><span>/</span>Supplier Management &amp; Cost Reduction</p>
+  <h1>Get more from the suppliers you buy from</h1>
+  <p class="lead2">Sourceaz reviews your suppliers, compares quotations, negotiates pricing and finds alternatives, so you know you’re buying well.</p>
+  <div class="btns"><a class="btn btn-o" href="#contact">Request a Consultation</a><a class="btn btn-d" href="#covers">See How We Help</a></div>
+  <div class="trio">
+   <figure class="a"><img src="img/bg13.jpeg" alt="Two colleagues reviewing an order on a clipboard beside shipping containers at a port" width="1344" height="756" decoding="async"></figure>
+   <figure class="b"><img src="img/bg15.jpeg" alt="Two colleagues inspecting machined metal parts and a tablet on a workbench" width="1344" height="756" decoding="async"></figure>
+   <figure class="c"><img src="img/bg14.jpeg" alt="Three colleagues discussing metal parts and stock on a warehouse floor" width="1344" height="756" decoding="async"></figure>
+  </div>
+ </div>
+</section>
+
+<main>
+
+<section class="tint" id="covers">
+ <div class="wrap">
+  <h2 style="max-width:15em">Five ways we help you buy better</h2>
+  <p style="margin-top:16px;max-width:40em">From the conversation with the supplier to the decision you make, we handle the work and recommend what to do.</p>
+  <div class="bento">
+   <div class="bc b1"><span class="no">01</span><h3>Supplier negotiations</h3><p class="k">Better pricing and terms, negotiated for you</p><p>We negotiate with your suppliers on your behalf, using quotations and comparisons to support the conversation.</p><ul class="bl"><li>Pricing and terms discussed with suppliers</li><li>Requests backed up by comparisons</li><li>Agreed outcomes confirmed with you</li></ul></div>
+   <div class="bc b2"><span class="no">02</span><h3>Quotation comparisons</h3><p class="k">Like for like, side by side</p><p>We collect quotations on the same specification and compare price, lead time and terms, so you can see which offer is the best value.</p>
+    <div class="qs" role="img" aria-label="Illustration of three quotations compared side by side, with the lowest price highlighted"><div><span>Quote A</span><i style="width:100%"></i></div><div class="best"><span>Quote B</span><i style="width:62%"></i></div><div><span>Quote C</span><i style="width:80%"></i></div><small>Illustration only</small></div></div>
+   <div class="bc b3"><figure class="pic" style="margin:0"><img src="img/bg11.jpeg" alt="Two colleagues in hard hats checking stock and paperwork outside a warehouse" width="1344" height="756" loading="lazy" decoding="async"></figure><div class="in2"><span class="no">03</span><h3>Supplier performance</h3><p class="k">Know how your suppliers are really doing</p><p>We review delivery, quality and responsiveness for your current suppliers, so strong performers and problems are both visible.</p><ul class="bl"><li>Delivery reliability and lead times</li><li>Product quality and any issues</li><li>Communication and responsiveness</li></ul></div></div>
+   <div class="bc b4"><div class="in2"><span class="no">04</span><h3>Alternative suppliers</h3><p class="k">A back-up plan, and sometimes a better option</p><p>We identify alternative suppliers, locally and overseas, so you aren’t dependent on a single source.</p><ul class="bl"><li>Local and international options</li><li>Shortlisted against your requirements</li><li>Sourcing support if you want to switch</li></ul></div><figure class="pic" style="margin:0"><img src="img/bg4.jpeg" alt="Two colleagues comparing product samples at a table, with a world map on the wall" width="1500" height="587" loading="lazy" decoding="async"></figure></div>
+   <div class="bc b5"><div><span class="no">05</span><h3>Cost-saving opportunities</h3><p class="k">Spot where your money could go further</p><p>We review what you buy and from whom, then recommend where savings could be made. The decision always stays with you.</p></div><ul class="bl" style="margin:0"><li>A review of your purchasing and supplier spend</li><li>Opportunities to improve pricing, terms and ordering</li><li>Clear recommendations you can act on</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<div class="photo-band" style="background-image:linear-gradient(100deg,rgba(11,18,48,.9) 18%,rgba(20,47,148,.55)),url(img/bg2.jpeg)"><div class="wrap"><p class="band-q">Know what you pay,<br><span>and why you pay it.</span></p></div></div>
+
+<section id="how">
+ <div class="wrap">
+  <h2>How a supplier review works</h2>
+  <p style="margin-top:16px;max-width:36em">A straightforward process, from understanding your current suppliers to recommending what to change.</p>
+  <ol class="chev">
+   <li><b>1</b><h3>Review</h3><p>We review your current suppliers, what you buy and what you spend.</p></li>
+   <li><b>2</b><h3>Compare</h3><p>We compare quotations and supplier performance side by side.</p></li>
+   <li><b>3</b><h3>Negotiate</h3><p>We negotiate pricing and terms, and shortlist alternatives where needed.</p></li>
+   <li><b>4</b><h3>Report</h3><p>We report on savings opportunities and keep monitoring your suppliers.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="tint">
+ <div class="wrap">
+  <h2>Works well with</h2>
+  <div class="also" style="margin-top:30px">
+   <a class="r" href="outsourced-procurement-management.html"><h3>Outsourced Procurement Management</h3><p>We take over your day-to-day purchasing, with supplier negotiations and follow-ups built in.</p><span>Learn more</span></a>
+   <a class="r" href="global-supplier-sourcing.html"><h3>Global Supplier Sourcing</h3><p>Finding suitable overseas manufacturers and suppliers for your products.</p><span>Learn more</span></a>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="split">
+  <div>
+   <h2>Ready to review your suppliers?</h2>
+   <p style="margin-top:18px">Tell us who you buy from and what you buy. We will reply with how supplier management and cost reduction could work for your business.</p>
+   <div class="det"><a href="mailto:info@sourceaz.biz">info@sourceaz.biz</a><a href="tel:1300089357">1300 089 357</a><a href="https://www.sourceaz.biz">www.sourceaz.biz</a></div>
+   <div class="next"><h3>What happens next</h3><ol><li>We reply to your enquiry.</li><li>We talk through your purchasing needs in a consultation.</li><li>We recommend a scope of work and an agreed fee.</li></ol></div>
+  </div>
+  <form action="https://api.web3forms.com/submit" method="POST" data-enquiry data-label="Supplier Management &amp; Cost Reduction">
+   <div class="f"><label for="n">Name *</label><input id="n" name="name" required autocomplete="name"></div>
+   <div class="f"><label for="c">Company name</label><input id="c" name="company" autocomplete="organization"></div>
+   <div class="f"><label for="e">Email *</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+   <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="f"><label for="t">Type of business</label><select id="t" name="business_type"><option value="">Select your industry</option><option>Manufacturing &amp; Engineering</option><option>Plumbing, Tapware &amp; Building Products</option><option>Wholesale &amp; Distribution</option><option>Import &amp; Export</option><option>Hardware &amp; Industrial Supplies</option><option>Packaging &amp; General Merchandise</option><option>Retail &amp; Product-Based</option><option>Other</option></select></div>
+   <div class="f"><label for="s">What procurement support do you need?</label><select id="s" name="support_needed"><option value="">Select a service</option><option>Ongoing procurement management</option><option>Inventory &amp; purchasing planning</option><option selected>Supplier management &amp; cost reduction</option><option>Product sourcing support</option><option>Not sure yet</option></select></div>
+   <div class="f full"><label for="m">Message</label><textarea id="m" name="message" rows="4" placeholder="What does your business buy, and how often?"></textarea></div>
+   <button class="btn btn-o" type="submit">Request a Procurement Consultation</button>
+   <p class="note">* Required. We reply to every enquiry and use your details only to respond.</p>
+  </form>
+  </div>
+ </div>
+</section>
+
+</main>
+<footer><div class="wrap"><span>© Sourceaz. All rights reserved.</span><span>1300 089 357 · info@sourceaz.biz</span></div></footer>
+
+<a class="to-top" href="#top" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></a>
+
+<script>
+(function(){
+  var tt=document.querySelector(".to-top");
+  function chk(){tt.classList.toggle("show",window.scrollY>500)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+  var t=document.querySelector('.tog'),n=document.getElementById('nav');
+  t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+  var map=[['.trio figure','z',null],['#covers h2','',0],['#covers .wrap>p','',1],['.bc','',null],['.band-q','',0],['#how h2','',0],['#how .wrap>p','',1],['.chev li','l',null],
+   ['section.tint:not(#covers) h2','',0],['.also a.r','l',null],
+   ['#contact h2','',0],['#contact .split>div:first-child>p','',1],['.det','',2],['.next','',3],['form','',1]];
+  if('IntersectionObserver' in window){
+   var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -50px 0px'});
+   map.forEach(function(m){document.querySelectorAll(m[0]).forEach(function(el,i){el.classList.add('rv');if(m[1])el.classList.add(m[1]);el.style.setProperty('--d',((m[2]===null?i%3:m[2])*0.14)+'s');io.observe(el)})});
+  }else{document.documentElement.classList.remove('js')}
+})();
+</script>
+<script src="js/enquiry.js" defer></script>
+</body>
+</html>
