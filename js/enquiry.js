@@ -1,8 +1,8 @@
 /*
- * Sourceaz enquiry forms (Web3Forms)
+ * Sourceaz enquiry forms (Formspree)
  * ----------------------------------
  * Every form marked with the attribute  data-enquiry  is handled here.
- * Change the access key, the captcha switch or the wording in ONE place: this file.
+ * Change the Formspree form ID or the wording in ONE place: this file.
  *
  * Optional attributes on a form:
  *   data-label="Contact page"      page name used in the email subject (default: the page's main heading)
@@ -13,22 +13,17 @@
   'use strict';
 
   var CONFIG = {
-    accessKey: 'f7216337-66de-4b27-93dc-4610304b50f8',
-    endpoint: 'https://api.web3forms.com/submit',
-    useCaptcha: true,              // set to false to turn the hCaptcha box off (it is skipped automatically on localhost)
-    fromName: 'Sourceaz website',
+    formId: 'mvkrblgb',        // <-- paste your Formspree form ID here (the part after /f/ in your form's URL)
     subjectPrefix: 'New enquiry',
     fallbackEmail: 'info@sourceaz.biz'
   };
-
-  // hCaptcha does not run on localhost, so skip it while you test locally. It stays on for the live site.
-  if (/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)) CONFIG.useCaptcha = false;
+  var ENDPOINT = 'https://formspree.io/f/' + CONFIG.formId;
 
   var forms = document.querySelectorAll('form[data-enquiry]');
   if (!forms.length) return;
 
   var css = '.enq-res{grid-column:1/-1;min-height:1.4em;margin:0;font-weight:600;color:#b4261f}' +
-    '.enq-cap{grid-column:1/-1}' +
+    '.enq-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}' +
     '.enq-sent{background:#fff;border:1px solid #c7cfe6;border-radius:12px;padding:38px 28px;text-align:center}' +
     '.enq-sent:focus{outline:none}' +
     '.enq-ok{width:68px;height:68px;border-radius:50%;background:#1E9E6A;margin:0 auto 18px;display:flex;align-items:center;justify-content:center}' +
@@ -37,12 +32,6 @@
     '.enq-sent p{margin:12px auto 0;max-width:28em}' +
     '.enq-sent .enq-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-
-  if (CONFIG.useCaptcha) {
-    var s = document.createElement('script');
-    s.src = 'https://web3forms.com/client/script.js'; s.async = true; s.defer = true;
-    document.head.appendChild(s);
-  }
 
   function pageLabel(form) {
     if (form.dataset.label) return form.dataset.label;
@@ -59,46 +48,39 @@
   }
 
   forms.forEach(function (form) {
-    var label = pageLabel(form);
-    hidden(form, 'access_key', CONFIG.accessKey);
-    hidden(form, 'subject', CONFIG.subjectPrefix + ': ' + label);
-    hidden(form, 'from_name', CONFIG.fromName);
+    form.action = ENDPOINT;
+    hidden(form, '_subject', CONFIG.subjectPrefix + ': ' + pageLabel(form));
     hidden(form, 'page_url', location.href);
 
-    var trap = document.createElement('input');
-    trap.type = 'checkbox'; trap.name = 'botcheck'; trap.tabIndex = -1; trap.setAttribute('autocomplete', 'off'); trap.style.display = 'none';
-    form.insertBefore(trap, form.firstChild);
+    // Honeypot: real visitors never see or fill this; bots do.
+    var hp = document.createElement('input');
+    hp.type = 'text'; hp.name = '_gotcha'; hp.tabIndex = -1; hp.className = 'enq-hp';
+    hp.setAttribute('autocomplete', 'off'); hp.setAttribute('aria-hidden', 'true');
+    form.insertBefore(hp, form.firstChild);
 
     var btn = form.querySelector('button[type="submit"]');
-    if (CONFIG.useCaptcha && btn) {
-      var cap = document.createElement('div');
-      cap.className = 'h-captcha enq-cap'; cap.setAttribute('data-captcha', 'true');
-      btn.parentNode.insertBefore(cap, btn);
-    }
     var res = document.createElement('p');
     res.className = 'enq-res'; res.setAttribute('role', 'alert');
     if (btn) btn.parentNode.insertBefore(res, btn.nextSibling); else form.appendChild(res);
-
     var original = btn ? btn.textContent : '';
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (trap.checked) return;                       // a bot filled the hidden trap
-      var data = {};
-      new FormData(form).forEach(function (v, k) { data[k] = v; });
+      if (hp.value) return;                                   // a bot filled the hidden field
+      if (CONFIG.formId === 'YOUR_FORM_ID') {
+        res.textContent = 'This form is not connected yet. Please email ' + CONFIG.fallbackEmail + '.';
+        return;
+      }
       if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
       res.textContent = '';
 
-      fetch(CONFIG.endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data)
-      })
-        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      fetch(ENDPOINT, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (o) {
-          if (window.console) console.info('[Sourceaz enquiry] Web3Forms replied:', o.ok, o.j);   // open DevTools > Console to see it
-          if (o.ok && o.j && o.j.success) { success(form); }
-          else { throw new Error((o.j && o.j.message) || 'error'); }
+          if (window.console) console.info('[Sourceaz enquiry] Formspree replied:', o.ok, o.j);   // DevTools > Console
+          if (o.ok) { success(form); return; }
+          var msg = (o.j && o.j.errors && o.j.errors.length && o.j.errors.map(function (x) { return x.message; }).join(', ')) || (o.j && o.j.error) || 'error';
+          throw new Error(msg);
         })
         .catch(function (err) {
           res.textContent = 'Sorry, we could not send your enquiry (' + (err.message || 'error') + '). Please try again, or email ' + CONFIG.fallbackEmail + '.';
