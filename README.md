@@ -7,11 +7,11 @@ index.html, outsourced-procurement-management.html, inventory-purchasing-managem
 supplier-management-cost-reduction.html, global-supplier-sourcing.html, how-it-works.html, about.html, contact.html,
 and the 11 category pages: brass, steel, touch, plastic, seals, screw, micro, packaging, ceramic, alloys, glass.
 
-## Enquiry forms (Web3Forms)
+## Enquiry forms (Formspree)
 All forms are marked `data-enquiry` and handled by ONE file: `js/enquiry.js`.
-- The Web3Forms access key, the hCaptcha switch (`useCaptcha`) and the wording live at the top of that file.
+- Paste your Formspree form ID into `formId` at the top of that file (the part after `/f/` in your form's URL).
 - Each email subject names the page it came from, e.g. "New enquiry: Brass Components".
-- Turn on hCaptcha for your key in the Web3Forms dashboard, or set `useCaptcha: false` in `js/enquiry.js`.
+- Spam protection: a hidden honeypot field plus Formspree's own spam filtering. Captcha can be switched on in the Formspree dashboard if needed.
 
 ## Images
 `img/` holds the background photos (bg1 ... bg18) and brand files (favicon, logo-mark, logo-full).

@@ -13,7 +13,7 @@
   'use strict';
 
   var CONFIG = {
-    formId: 'mvkrblgb',        // <-- paste your Formspree form ID here (the part after /f/ in your form's URL)
+    formId: 'xzegayeg',        // <-- paste your Formspree form ID here (the part after /f/ in your form's URL)
     subjectPrefix: 'New enquiry',
     fallbackEmail: 'info@sourceaz.biz'
   };
@@ -47,7 +47,21 @@
     el.value = value;
   }
 
+  // Phone boxes accept only digits and + ( ) - . and spaces
+  var PHONE_BAD = /[^0-9+()\-. ]/g;
+  function setupPhone(input) {
+    input.setAttribute('inputmode', 'tel');
+    input.setAttribute('maxlength', '20');
+    input.setAttribute('pattern', '[0-9+\\(\\)\\- .]{6,20}');
+    input.setAttribute('title', 'Enter a phone number using digits only (you can also use + ( ) - and spaces), for example 1300 089 357');
+    input.addEventListener('input', function () {
+      var clean = input.value.replace(PHONE_BAD, '').replace(/^ +/, '');
+      if (clean !== input.value) input.value = clean;
+    });
+  }
+
   forms.forEach(function (form) {
+    form.querySelectorAll('input[type="tel"]').forEach(setupPhone);
     form.action = ENDPOINT;
     hidden(form, '_subject', CONFIG.subjectPrefix + ': ' + pageLabel(form));
     hidden(form, 'page_url', location.href);

@@ -400,11 +400,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
    <div class="det"><a href="mailto:info@sourceaz.biz">info@sourceaz.biz</a><a href="tel:1300089357">1300 089 357</a><a href="https://www.sourceaz.biz">www.sourceaz.biz</a></div>
    <div class="next"><h3>What happens next</h3><ol><li>We reply to your enquiry.</li><li>We confirm your specifications, quantities and target budget.</li><li>We research suppliers and send you quotations.</li></ol></div>
   </div>
-  <form action="https://api.web3forms.com/submit" method="POST" data-enquiry><input type="hidden" name="category" value="Ceramic Products">
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-enquiry><input type="hidden" name="category" value="Ceramic Products">
    <div class="f"><label for="n">Name *</label><input id="n" name="name" required autocomplete="name"></div>
    <div class="f"><label for="c">Company name</label><input id="c" name="company" autocomplete="organization"></div>
    <div class="f"><label for="e">Email *</label><input id="e" name="email" type="email" required autocomplete="email"></div>
-   <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+   <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" inputmode="tel" maxlength="20" pattern="[0-9+\(\)\- .]{6,20}" title="Enter a phone number using digits only (you can also use + ( ) - and spaces), for example 1300 089 357" autocomplete="tel"></div>
    <div class="f"><label for="t">Type of business</label><select id="t" name="business_type"><option value="">Select your industry</option><option>Manufacturing &amp; Engineering</option><option>Plumbing, Tapware &amp; Building Products</option><option>Wholesale &amp; Distribution</option><option>Import &amp; Export</option><option>Hardware &amp; Industrial Supplies</option><option>Packaging &amp; General Merchandise</option><option>Retail &amp; Product-Based</option><option>Other</option></select></div>
    <div class="f"><label for="s">What procurement support do you need?</label><select id="s" name="support_needed"><option value="">Select a service</option><option>Ongoing procurement management</option><option>Inventory &amp; purchasing planning</option><option>Supplier management &amp; cost reduction</option><option selected>Product sourcing support</option><option>Not sure yet</option></select></div>
    <div class="f full"><label for="m">Message</label><textarea id="m" name="message" rows="4" placeholder="What would you like sourced? Include specifications and quantities."></textarea></div>
