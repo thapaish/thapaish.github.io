@@ -9,6 +9,17 @@
  *   data-success="#sent"           element to show after sending (default: a thank-you box that replaces the form)
  *   data-hide="#formwrap"          element to hide after sending (default: the form itself)
  */
+/* Clean URLs: if a page is opened as /brass.html, show it as /brass in the address bar (GitHub Pages serves both). */
+(function () {
+  try {
+    if (location.protocol === 'file:' || !window.history || !history.replaceState) return;
+    var p = location.pathname;
+    if (!/\.html$/i.test(p)) return;
+    var clean = p.replace(/(^|\/)index\.html$/i, '$1').replace(/\.html$/i, '');
+    history.replaceState(null, '', (clean || '/') + location.search + location.hash);
+  } catch (e) {}
+})();
+
 (function () {
   'use strict';
 
@@ -113,7 +124,7 @@
       target.innerHTML = '<div class="enq-ok"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div>' +
         '<h3>Thank you, your enquiry has been sent</h3>' +
         '<p>We will reply to you as soon as we can. In the meantime, you can see how we work.</p>' +
-        '<div class="enq-links"><a class="btn btn-o" href="how-it-works.html">See how it works</a></div>';
+        '<div class="enq-links"><a class="btn btn-o" href="how-it-works">See how it works</a></div>';
       form.parentNode.insertBefore(target, form.nextSibling);
     } else { target.hidden = false; }
     try { target.focus(); target.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (x) {}

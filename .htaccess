@@ -1,0 +1,6 @@
+# Only needed when testing on a local Apache server (XAMPP etc.): lets /brass load brass.html.
+# GitHub Pages ignores this file and already serves clean URLs.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)$ $1.html [L]
